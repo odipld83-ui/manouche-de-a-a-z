@@ -60,6 +60,20 @@ function diagram(item, root, start, grip, diagonal) {
   return svg;
 }
 
+export function chordDiagram(chord) {
+  const catalogId = chord.suffix === '6/9' ? '69' : chord.suffix;
+  const entry = CATALOG.find((item) => item.category === 'Accords' && item.id === catalogId);
+  const grip = entry?.grips ? chordGrip(entry, chord.root, entry.grips[0].bass) : null;
+  const item = { name: chord.symbol, suffix: chord.suffix, degrees: chord.degrees };
+  const start = grip?.length ? Math.max(0, Math.min(...grip.map((point) => point.fret)) - 1) : 0;
+  return el('figure', { class: 'chord-diagram' },
+    el('figcaption', {}, grip ? `${chord.symbol} : forme déplaçable (cordes indiquées).` : `${chord.symbol} : notes de l’accord, sans doigté imposé.`),
+    diagram(item, chord.root, start, grip, null),
+    el('ul', { class: 'degree-legend' }, chord.degrees.map(([degree, interval]) =>
+      el('li', {}, el('span', { class: 'degree-dot', style: `background:${COLORS[degree] || '#333'}` }, degree),
+        ` ${spellDegree(chord.root, NOTES[chord.root][0], degree, interval)}`))));
+}
+
 export function fretboard({ initial = 'm6', root: initialRoot = 9 } = {}) {
   let item = CATALOG.find((entry) => entry.id === initial) || CATALOG[1];
   let root = initialRoot;

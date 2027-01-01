@@ -187,3 +187,18 @@ textarea { display: block; width: 100%; margin: .5rem 0; padding: .5rem; font: i
 .analysis-details { margin: .5rem 0; }
 .analysis-details summary { padding: .75rem; min-height: 48px; border: 1px solid var(--accent); border-radius: .5rem; cursor: pointer; }
 .analysis-error { color: #9b1c1c; font-weight: 700; }
+
+.pump-controls { display: grid; gap: .75rem; margin: 1rem 0; }
+.pump-controls label:not(.check), main > label { display: block; font-weight: 700; }
+.pump-controls select, .pump-controls input[type='number'], main > label select {
+  display: block; width: 100%; min-height: 48px; margin-top: .3rem; font: inherit;
+}
+.pump-grid { display: flex; overflow-x: auto; gap: .5rem; scroll-behavior: smooth; padding: .5rem 0; }
+.pump-bar { flex: 0 0 8rem; display: flex; flex-direction: column; min-height: 4rem; border: 2px solid #8c7f70; padding: .5rem; border-radius: .5rem; }
+.pump-bar.active { border-color: var(--accent); background: var(--soft); }
+.pump-now, .tuner-reading { font-size: 1.4rem; font-weight: 700; }
+.chord-diagram { margin: 1rem 0; }
+.chord-diagram svg { width: 100%; height: auto; }
+.tuner-meter { position: relative; width: 12rem; max-width: 90%; height: 6rem; margin: 1rem auto; border: 3px solid #665c54; border-bottom: 0; border-radius: 12rem 12rem 0 0; }
+.tuner-meter::after { content: '▼'; position: absolute; left: 50%; top: 0; transform: translateX(-50%); color: var(--accent); }
+.tuner-needle { position: absolute; width: 4px; height: 4.5rem; bottom: 0; left: 50%; transform-origin: bottom; background: var(--accent); transition: transform .12s; }

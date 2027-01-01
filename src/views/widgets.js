@@ -41,11 +41,15 @@ export function videoPlayer(videos) {
 
 export function metronome(startTempo, onCleanup) {
   const engine = createMetronome();
-  let tempo = startTempo;
+  let tempo = Math.min(260, Math.max(30, startTempo));
   const value = el('output', {}, `${tempo} bpm`);
-  const toggle = button('▶ Métronome', () => {
+  const error = el('p', { role: 'status' });
+  const toggle = button('▶ Métronome', async () => {
     if (engine.running) engine.stop();
-    else engine.start();
+    else {
+      try { await engine.start(); error.textContent = ''; }
+      catch (issue) { error.textContent = `Métronome : ${issue.message}`; }
+    }
     toggle.textContent = engine.running ? '■ Stop' : '▶ Métronome';
   }, { class: 'primary' });
   const change = (delta) => {
@@ -54,7 +58,7 @@ export function metronome(startTempo, onCleanup) {
     value.textContent = `${tempo} bpm`;
   };
   engine.setTempo(tempo);
-  onCleanup(() => engine.stop());
+  onCleanup(() => { engine.close().catch((issue) => console.error('Métronome :', issue)); });
   return el(
     'div',
     { class: 'metronome' },
@@ -63,6 +67,8 @@ export function metronome(startTempo, onCleanup) {
       value,
       button('+5', () => change(5), { 'aria-label': 'Accélérer de 5 bpm' })),
     toggle,
+    button('C’est propre : +5 bpm', () => change(5)),
     el('p', {}, 'Accents sur les temps 2 et 4.'),
+    error,
   );
 }
