@@ -1,6 +1,28 @@
 import data from '../data/lessons.json';
 import { buildCourse } from './lib/course.js';
 import { renderHome } from './views/home.js';
+import { renderLesson } from './views/lesson.js';
 import './styles.css';
 
-document.querySelector('#app').append(renderHome(buildCourse(data)));
+const app = document.querySelector('#app');
+const course = buildCourse(data);
+let cleanups = [];
+
+// #/lecon/<id>/<étape> ouvre une leçon ; tout autre fragment reste sur l'accueil.
+function render({ keepScroll = false } = {}) {
+  cleanups.forEach((cleanup) => cleanup());
+  cleanups = [];
+  const y = window.scrollY;
+  const [, route, id, step] = location.hash.split('/');
+  const lesson = route === 'lecon'
+    ? renderLesson(course, id, Number(step), (fn) => cleanups.push(fn), () => render({ keepScroll: true }))
+    : null;
+  app.replaceChildren(lesson ?? renderHome(course));
+  const anchor = !lesson && location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  if (keepScroll) window.scrollTo(0, y);
+  else if (anchor) anchor.scrollIntoView();
+  else window.scrollTo(0, 0);
+}
+
+window.addEventListener('hashchange', () => render());
+render();
