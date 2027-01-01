@@ -14,6 +14,7 @@ export function renderHome(course) {
 
   return el('main', {},
     el('h1', {}, 'Manouche de A à Z'),
+    el('a', { class: 'btn primary', href: '#/dictionnaire' }, 'Manche et dictionnaire'),
     due.length > 0 && el('section', {},
       el('h2', {}, `À réviser aujourd’hui (${due.length})`),
       due.map((lesson) => lessonLink(lesson))),
