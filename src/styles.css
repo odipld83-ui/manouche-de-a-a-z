@@ -202,3 +202,12 @@ textarea { display: block; width: 100%; margin: .5rem 0; padding: .5rem; font: i
 .tuner-meter { position: relative; width: 12rem; max-width: 90%; height: 6rem; margin: 1rem auto; border: 3px solid #665c54; border-bottom: 0; border-radius: 12rem 12rem 0 0; }
 .tuner-meter::after { content: '▼'; position: absolute; left: 50%; top: 0; transform: translateX(-50%); color: var(--accent); }
 .tuner-needle { position: absolute; width: 4px; height: 4.5rem; bottom: 0; left: 50%; transform-origin: bottom; background: var(--accent); transition: transform .12s; }
+.print-sheet { display: none; }
+.session-blocks { padding-left: 1.5rem; }
+@media print {
+  body { background: white; color: black; font-size: 11pt; }
+  .screen { max-width: none; padding: 0; }
+  .screen > header, .screen > .content, .screen > .bottom { display: none; }
+  .print-sheet { display: block; }
+  .print-sheet h1, .print-sheet h2 { color: black; margin: .5em 0; }
+}

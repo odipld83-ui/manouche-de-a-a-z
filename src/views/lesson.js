@@ -194,6 +194,25 @@ export function renderLesson(course, id, stepIndex, onCleanup, rerender) {
     ? link(lessonHref(lesson.id, step + 1), 'Suivant ›', 'btn primary')
     : link(next && lessonHref(next.id), next && `${next.id} ›`, 'btn primary');
 
+  const printSheet = !open ? el('article', { class: 'print-sheet' },
+    el('h1', {}, `${lesson.id} · ${lesson.title}`),
+    el('p', {}, 'Essaie d’abord à l’oreille pour accéder à la fiche complète.'))
+    : el('article', { class: 'print-sheet' },
+    el('h1', {}, `${lesson.id} · ${lesson.title}`),
+    el('h2', {}, 'Objectif'), el('p', {}, lessonObjective(lesson)),
+    el('h2', {}, 'Oreille d’abord'), el('p', {}, lesson.earFirst),
+    el('h2', {}, 'À retenir'),
+    el('p', {}, open ? lesson.visualSchema?.title || 'Schéma non fourni.' : 'Essaie d’abord à l’oreille pour révéler le schéma.'),
+    el('h2', {}, 'Exercice'), el('p', {}, lesson.exercise?.description),
+    el('p', {}, tempoLine(lesson.exercise ?? {})),
+    el('h2', {}, 'Astuces'), list(lesson.tips),
+    lesson.mnemonic && el('p', {}, lesson.mnemonic),
+    el('h2', {}, 'Mini-test'), el('p', {}, lesson.miniTest),
+    el('p', {}, lesson.validation),
+    el('h2', {}, 'Moment jeu'), el('p', {}, lesson.funMoment?.grille),
+    list(lesson.funMoment?.consignes),
+    lesson.funMoment?.defiPlaisir && el('p', {}, `Défi : ${lesson.funMoment.defiPlaisir}`));
+
   return el('main', { class: 'screen' },
     el('header', {},
       el('nav', { class: 'row', 'aria-label': 'Leçons' },
@@ -201,7 +220,10 @@ export function renderLesson(course, id, stepIndex, onCleanup, rerender) {
         link(`#module-${lesson.module}`, 'Carte'),
         link(next && lessonHref(next.id), next && `${next.id} »`)),
       el('h1', {}, `${lesson.id} · ${lesson.title}`),
-      el('p', { class: 'step' }, `${step + 1}/${STEPS.length} · ${name}`)),
+      el('p', { class: 'step' }, `${step + 1}/${STEPS.length} · ${name}`),
+      button('Imprimer la fiche', () => window.print(), { disabled: !open }),
+      !open && el('p', {}, 'Essaie d’abord à l’oreille pour imprimer la fiche complète.')),
     el('div', { class: 'content' }, content.flat().filter(Boolean)),
-    el('nav', { class: 'bottom', 'aria-label': 'Étapes' }, back, forward));
+    el('nav', { class: 'bottom', 'aria-label': 'Étapes' }, back, forward),
+    printSheet);
 }
