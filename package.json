@@ -10,6 +10,7 @@
     "dev": "vite",
     "validate": "node scripts/validate-data.js",
     "test": "node --test",
+    "verify:pages": "node scripts/verify-pages.js",
     "build": "npm run validate && vite build",
     "preview": "vite preview"
   },

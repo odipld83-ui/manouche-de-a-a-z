@@ -6,6 +6,8 @@ Installation locale : `npm ci`, puis `npm run dev`. Tests : `npm test` ; compila
 
 L'application doit d'abord être publiée sur une adresse HTTPS : l'artefact de compilation seul ne fournit pas d'adresse publique. Ouvre cette adresse dans Brave, puis utilise le menu du navigateur et choisis « Installer l'application » ou « Ajouter à l'écran d'accueil » selon la version. Lance-la une première fois en ligne pour enregistrer son cache ; ensuite, l'interface et les données fonctionnent hors ligne, mais les vidéos YouTube exigent le réseau. L'accordeur demande l'autorisation du micro à l'utilisation.
 
+Sur GitHub Pages, l’URL du dépôt de projet est `https://odipld83-ui.github.io/manouche-de-a-a-z/`. Le workflow `.github/workflows/pages.yml` compile avec la base `/manouche-de-a-a-z/` et publie `dist` à chaque push sur `main`.
+
 Pour sauvegarder ou transférer tes données, ouvre « Sauvegarder ma progression » : l'export JSON contient la progression et les listes. L'import remplace celles de l'appareil après confirmation. Conserve une copie personnelle : vider les données du navigateur peut supprimer le stockage local.
 
 ## Mettre à jour les leçons
