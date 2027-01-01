@@ -156,3 +156,21 @@ input[type='number'] { flex: 1; min-width: 0; min-height: 48px; font: inherit; }
   color: var(--accent);
   font-weight: 700;
 }
+
+.fretboard-tool label, main > label { display: block; margin: 1rem 0; font-weight: 700; }
+.fretboard-tool select, main > label select, main > label input {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  font: inherit;
+  margin-top: 0.4rem;
+}
+.fretboard-tool svg { display: block; width: 100%; height: auto; margin: 1rem 0; }
+.keys, .shape-controls, .dictionary-results { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.5rem 0; }
+.keys button { flex: 1 0 48px; padding: 0.4rem; }
+.shape-controls button, .dictionary-results button { flex: 1 1 12rem; }
+.fretboard-tool > button { margin: 0.4rem 0.4rem 0.4rem 0; }
+button.selected, button[aria-pressed='true'] { background: var(--accent); color: white; }
+.degree-legend { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; padding: 0; }
+.degree-legend li { display: flex; align-items: center; gap: 0.25rem; }
+.degree-dot { display: inline-flex; min-width: 2rem; height: 2rem; align-items: center; justify-content: center; border-radius: 50%; color: white; font-weight: bold; }

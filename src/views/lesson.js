@@ -6,6 +6,7 @@ import {
 } from '../lib/progress.js';
 import { splitVideos } from '../lib/video.js';
 import { metronome, videoPlayer } from './widgets.js';
+import { fretboard } from './fretboard.js';
 
 export const STEPS = ['Objectif', 'Oreille', 'Schéma', 'Vidéo', 'Exercice', 'Astuces', 'Mini-test', 'Jeu', 'Bilan'];
 const LOCKED = new Set(['Schéma', 'Vidéo']);
@@ -16,6 +17,12 @@ const checks = new Map();
 
 const list = (items = []) => el('ul', {}, items.map((item) => el('li', {}, item)));
 const lessonHref = (id, step = 0) => `#/lecon/${id}/${step}`;
+
+// Examples are explicitly labeled as exploration: lesson data contains no fret positions.
+const lessonExamples = {
+  L6: '6', L20: 'arpm6', L22: 'arp6', L25: 'major-scale',
+  L26: 'harmonic-minor', L27: 'diminished', L34: 'm6',
+};
 
 function tempoLine({ tempoStart, tempoTarget, minutes }) {
   return [
@@ -67,6 +74,8 @@ const CONTENT = {
 
   Schéma: ({ lesson, moduleLessons }) => [
     el('figure', { class: 'schema' }, el('figcaption', {}, 'À retenir'), el('p', { class: 'big' }, lesson.visualSchema?.title ?? lesson.title)),
+    el('p', { class: 'notice' }, 'Le fichier de la leçon ne fournit pas de positions sur le manche. Explore cette forme : elle ne remplace pas la solution de la leçon.'),
+    fretboard({ initial: lessonExamples[lesson.id] || 'm6' }),
     isRevision(lesson) && el('h3', {}, 'Les schémas du chapitre'),
     isRevision(lesson) && moduleLessons.map((item) =>
       el('a', { class: 'card', href: lessonHref(item.id, STEPS.indexOf('Schéma')) },
