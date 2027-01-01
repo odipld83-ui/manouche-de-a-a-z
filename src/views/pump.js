@@ -33,7 +33,7 @@ export function renderPump(onCleanup) {
     now.textContent = `${step.silent ? 'Break — à toi !' : step.chord.symbol} · mesure ${step.bar + 1} · temps ${step.beat + 1}`;
     [...grid.children].forEach((node, i) => node.classList.toggle('active', i === step.bar));
     const active = grid.children[step.bar];
-    if (active) grid.scrollLeft = active.offsetLeft - grid.offsetLeft - (grid.clientWidth - active.clientWidth) / 2;
+    if (active) grid.scrollTop = active.offsetTop - grid.offsetTop;
     const signature = `${step.chord.symbol}:${step.chord.root}`;
     if (currentChord !== signature) {
       currentChord = signature;

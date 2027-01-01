@@ -91,7 +91,14 @@ button,
 }
 
 .primary { background: var(--accent); color: #fff; }
-button:disabled { opacity: 0.45; }
+button:disabled { color: #595959; background: #e8e8e8; border-color: #777; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 3px solid #005fcc; outline-offset: 3px;
+}
+a:not(.btn):not(.map-tile):not(.lesson):not(.card):not(.chip) {
+  display: inline-flex; align-items: center; min-height: 44px; min-width: 44px;
+}
+select, input:not([type='checkbox']):not([type='radio']), textarea { min-height: 44px; max-width: 100%; font: inherit; }
 .content > button,
 .content > .btn,
 .video > button,
@@ -193,8 +200,8 @@ textarea { display: block; width: 100%; margin: .5rem 0; padding: .5rem; font: i
 .pump-controls select, .pump-controls input[type='number'], main > label select {
   display: block; width: 100%; min-height: 48px; margin-top: .3rem; font: inherit;
 }
-.pump-grid { display: flex; overflow-x: auto; gap: .5rem; scroll-behavior: smooth; padding: .5rem 0; }
-.pump-bar { flex: 0 0 8rem; display: flex; flex-direction: column; min-height: 4rem; border: 2px solid #8c7f70; padding: .5rem; border-radius: .5rem; }
+.pump-grid { position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); max-height: 15rem; overflow-y: auto; gap: .5rem; scroll-behavior: smooth; padding: .5rem 0; }
+.pump-bar { display: flex; flex-direction: column; min-height: 4rem; border: 2px solid #8c7f70; padding: .5rem; border-radius: .5rem; }
 .pump-bar.active { border-color: var(--accent); background: var(--soft); }
 .pump-now, .tuner-reading { font-size: 1.4rem; font-weight: 700; }
 .chord-diagram { margin: 1rem 0; }

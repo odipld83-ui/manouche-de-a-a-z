@@ -54,7 +54,7 @@ function diagram(item, root, start, grip, diagonal) {
     const y = top + (5 - point.string) * spacing;
     const opacity = point.fret === start || point.fret === start + 5 ? 0.38 : 1;
     svg.append(svgNode('circle', { cx: x, cy: y, r: 14, fill: COLORS[point.degree] || '#333', opacity }));
-    svg.append(svgNode('text', { x, y: y + 4, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 'bold', fill: 'white' }, point.degree));
+    svg.append(svgNode('text', { x, y: y + 4, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 'bold', fill: opacity < 1 ? '#17120f' : 'white' }, point.degree));
   });
   svg.append(svgNode('text', { x: width / 2, y: 235, 'text-anchor': 'middle', 'font-size': 13 }, 'Cases grisées : positions voisines'));
   return svg;
