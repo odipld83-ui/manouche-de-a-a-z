@@ -1,38 +1,30 @@
 import { isRevision } from '../lib/course.js';
-
-function el(tag, className, text) {
-  const node = document.createElement(tag);
-  if (className) node.className = className;
-  if (text !== undefined) node.textContent = text;
-  return node;
-}
+import { el } from '../lib/dom.js';
+import { dueReview, loadProgress } from '../lib/progress.js';
 
 export function renderHome(course) {
-  const page = el('main');
-  page.append(el('h1', null, 'Manouche de A à Z'));
+  const progress = loadProgress();
+  const lessonLink = (lesson, extra = '') =>
+    el('a', { class: `lesson${isRevision(lesson) ? ' revision' : ''}`, href: `#/lecon/${lesson.id}/0` },
+      el('span', { class: 'badge' }, lesson.id),
+      el('span', {}, `${lesson.title}${extra}`));
 
-  const map = el('nav', 'map');
-  map.setAttribute('aria-label', 'Carte des modules');
-  for (const module of course) {
-    const link = el('a', 'map-tile');
-    link.href = `#module-${module.id}`;
-    link.append(el('strong', null, `Module ${module.id}`), el('span', null, module.title ?? ''));
-    map.append(link);
-  }
-  page.append(map);
+  const lessons = course.flatMap((module) => module.lessons);
+  const due = lessons.filter((lesson) => dueReview(progress[lesson.id]));
 
-  for (const module of course) {
-    const section = el('section');
-    section.id = `module-${module.id}`;
-    section.append(el('h2', null, `Module ${module.id} — ${module.title ?? ''}`));
-    const list = el('ol', 'lessons');
-    for (const lesson of module.lessons) {
-      const item = el('li', isRevision(lesson) ? 'lesson revision' : 'lesson');
-      item.append(el('span', 'badge', lesson.id), el('span', null, lesson.title));
-      list.append(item);
-    }
-    section.append(list);
-    page.append(section);
-  }
-  return page;
+  return el('main', {},
+    el('h1', {}, 'Manouche de A à Z'),
+    due.length > 0 && el('section', {},
+      el('h2', {}, `À réviser aujourd’hui (${due.length})`),
+      due.map((lesson) => lessonLink(lesson))),
+    el('nav', { class: 'map', 'aria-label': 'Carte des modules' },
+      course.map((module) =>
+        el('a', { class: 'map-tile', href: `#module-${module.id}` },
+          el('strong', {}, `Module ${module.id}`), el('span', {}, module.title ?? '')))),
+    course.map((module) =>
+      el('section', { id: `module-${module.id}` },
+        el('h2', {}, `Module ${module.id} — ${module.title ?? ''}`),
+        el('ol', { class: 'lessons' },
+          module.lessons.map((lesson) =>
+            el('li', {}, lessonLink(lesson, progress[lesson.id]?.doneAt ? ' ✓' : '')))))));
 }
