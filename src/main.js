@@ -11,6 +11,7 @@ import { renderSession } from './views/session.js';
 import { renderSongbook } from './views/songbook.js';
 import { renderEar } from './views/ear.js';
 import { renderMethods } from './views/methods.js';
+import { renderBackup } from './views/backup.js';
 import './styles.css';
 
 const app = document.querySelector('#app');
@@ -30,6 +31,7 @@ function render({ keepScroll = false } = {}) {
     dictionnaire: renderDictionary, harmonie: renderHarmony, analyseur: renderAnalyzer,
     pompe: renderPump, accordeur: renderTuner, oreille: renderEar, methodes: renderMethods,
     songbook: () => renderSongbook(course), seance: () => renderSession(course),
+    sauvegarde: () => renderBackup(course),
   };
   app.replaceChildren(lesson ?? (pages[route] ? pages[route]((fn) => cleanups.push(fn)) : renderHome(course)));
   const anchor = !lesson && location.hash.length > 1 && document.getElementById(location.hash.slice(1));
