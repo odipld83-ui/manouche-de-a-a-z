@@ -3,6 +3,8 @@ import { buildCourse } from './lib/course.js';
 import { renderHome } from './views/home.js';
 import { renderLesson } from './views/lesson.js';
 import { renderDictionary } from './views/dictionary.js';
+import { renderHarmony } from './views/harmony.js';
+import { renderAnalyzer } from './views/analyzer.js';
 import './styles.css';
 
 const app = document.querySelector('#app');
@@ -18,7 +20,8 @@ function render({ keepScroll = false } = {}) {
   const lesson = route === 'lecon'
     ? renderLesson(course, id, Number(step), (fn) => cleanups.push(fn), () => render({ keepScroll: true }))
     : null;
-  app.replaceChildren(lesson ?? (route === 'dictionnaire' ? renderDictionary() : renderHome(course)));
+  const pages = { dictionnaire: renderDictionary, harmonie: renderHarmony, analyseur: renderAnalyzer };
+  app.replaceChildren(lesson ?? (pages[route] ? pages[route]() : renderHome(course)));
   const anchor = !lesson && location.hash.length > 1 && document.getElementById(location.hash.slice(1));
   if (keepScroll) window.scrollTo(0, y);
   else if (anchor) anchor.scrollIntoView();

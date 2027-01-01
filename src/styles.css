@@ -174,3 +174,16 @@ button.selected, button[aria-pressed='true'] { background: var(--accent); color:
 .degree-legend { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; padding: 0; }
 .degree-legend li { display: flex; align-items: center; gap: 0.25rem; }
 .degree-dot { display: inline-flex; min-width: 2rem; height: 2rem; align-items: center; justify-content: center; border-radius: 50%; color: white; font-weight: bold; }
+
+.home-tools { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 1rem; }
+.harmony-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .5rem; }
+.harmony-card, .analysis-card { border: 1px solid #8c7f70; border-radius: .75rem; padding: .75rem; margin: .5rem 0; background: white; }
+.harmony-card h2 { margin: .5rem 0; }
+.harmony-degree { display: inline-flex; min-width: 2.5rem; height: 2.5rem; align-items: center; justify-content: center; background: var(--accent); color: white; border-radius: 50%; }
+.harmony-note { font-weight: 700; }
+.functions { list-style: none; padding: 0; }
+.functions li { padding: .5rem; border-bottom: 1px solid #c6b8a7; }
+textarea { display: block; width: 100%; margin: .5rem 0; padding: .5rem; font: inherit; }
+.analysis-details { margin: .5rem 0; }
+.analysis-details summary { padding: .75rem; min-height: 48px; border: 1px solid var(--accent); border-radius: .5rem; cursor: pointer; }
+.analysis-error { color: #9b1c1c; font-weight: 700; }

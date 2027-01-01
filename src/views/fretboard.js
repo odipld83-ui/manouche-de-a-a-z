@@ -1,6 +1,6 @@
 import { button, el } from '../lib/dom.js';
 import { playNotes } from '../lib/audio.js';
-import { CATALOG, NOTES, TUNING, chordGrip, minorSixDiagonal, mod, noteName, positions } from '../lib/music.js';
+import { CATALOG, NOTES, TUNING, chordGrip, minorSixDiagonal, mod, noteName, positions, spellDegree } from '../lib/music.js';
 
 const COLORS = {
   '1': '#9b1c1c', '2': '#24518b', '♭2': '#24518b', '9': '#24518b',
@@ -102,7 +102,7 @@ export function fretboard({ initial = 'm6', root: initialRoot = 9 } = {}) {
     selector.value = item.id;
     const legend = el('ul', { class: 'degree-legend' }, item.degrees.map(([degree, interval]) =>
       el('li', {}, el('span', { class: 'degree-dot', style: `background:${COLORS[degree] || '#333'}` }, degree),
-        ` ${noteName(root + interval)}`)));
+        ` ${spellDegree(root, NOTES[root][0], degree, interval)}`)));
     const controls = el('div', { class: 'row' },
       button('‹ Position', () => { start = Math.max(0, start - 4); draw(); }, { disabled: start === 0 || gripMode }),
       button('Position ›', () => { start = Math.min(19, start + 4); draw(); }, { disabled: start === 19 || gripMode }));
@@ -119,7 +119,7 @@ export function fretboard({ initial = 'm6', root: initialRoot = 9 } = {}) {
         draw();
       }, { 'aria-pressed': String(diagonalMode) });
     const noteButtons = item.degrees.map(([degree, interval]) =>
-      button(`${degree} · ${noteName(root + interval)}`, () => safePlay([60 + root + interval])));
+      button(`${degree} · ${spellDegree(root, NOTES[root][0], degree, interval)}`, () => safePlay([60 + root + interval])));
     box.replaceChildren(
       el('label', {}, 'Forme', selector),
       el('p', {}, 'Tonalité : ', el('strong', {}, NOTES[root])),
