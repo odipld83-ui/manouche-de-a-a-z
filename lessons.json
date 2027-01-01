@@ -1,0 +1,4049 @@
+{
+  "meta": {
+    "title": "Manouche de A à Z — données des leçons",
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "source": "Rapport de recherche du 2027-01-01 (48 leçons, vidéos YouTube vérifiées via l'index, une vérifiée live) + notes/moments-jeu.md ; 9 révisions R0-R8 construites à partir des modules. Aucune URL inventée."
+  },
+  "modules": [
+    {
+      "id": 0,
+      "title": "Diagnostic, posture, médiator, attaque butée, son",
+      "description": "photo mentale « main droite flottante, poignet cassé, médiator épais (1-3 mm) » ; trajectoire du médiator : bas-buté sur corde suivante / haut libre / poussée (sweep). Carte : cordes à vide comme terrain d'entraînement MD seule"
+    },
+    {
+      "id": 1,
+      "title": "La pompe et les accords",
+      "description": "2 familles déplaçables — basse corde 6 (pouce possible) et basse corde 5 ; formes 6, 6/9, m6, 9, dim7 (répétée tous les 3 frettes) ; grille-pompe « boum-tchak » 2 et 4 accentués. Connexion : même forme transposée = nouvel accord, la basse donne le nom"
+    },
+    {
+      "id": 2,
+      "title": "Harmonie manouche",
+      "description": "cartes de grilles (16/32 mesures, AABA), flèches II→V→I, anatole I-VI-II-V, cadence andalouse i-bVII-bVI-V, diminué = pont chromatique"
+    },
+    {
+      "id": 3,
+      "title": "Arpèges",
+      "description": "le « CAGED manouche » : formes d'arpèges reliées, diagonales 2 notes/corde (héritage 2 doigts de Django), forme magique m6=m7b5 d'une tierce plus bas = 9 sur dominante. Systèmes de référence : van Hemert « 5 formes fondamentales + loops », Yaakov « 4 familles, vertical/horizontal », Franki CAGED mineur"
+    },
+    {
+      "id": 4,
+      "title": "Gammes, chromatismes, encadrements",
+      "description": "gammes en diagonales 2 notes/corde plutôt que boîtes ; mineure harmonique = arpège m6 + sensible ; encadrement = cible entourée haut/bas"
+    },
+    {
+      "id": 5,
+      "title": "Langage et phrasé",
+      "description": "licks = formes déplaçables étiquetées par accord ; motifs rythmiques en grille de croches swing ; ornements (bends, vibrato, glissés, octaves, tremolo, triolets balayés)"
+    },
+    {
+      "id": 6,
+      "title": "Répertoire : 10 standards progressifs",
+      "description": "pour chaque titre : carte de grille, forme d'accord dominante, zone du manche du thème. Ordre : du plus simple (Minor Swing) au plus rapide (Joseph Joseph, Les Yeux Noirs)"
+    },
+    {
+      "id": 7,
+      "title": "Improvisation et jam",
+      "description": "plan de chorus (entrée, développement, climax, sortie), carte des repères (début de A, pont, dernière phrase), signaux de jam"
+    },
+    {
+      "id": 8,
+      "title": "Vitesse et performance",
+      "description": "échelle de tempo, formes diagonales rapides, journal de tempos par leçon"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "L1",
+      "module": 0,
+      "order": 1,
+      "title": "Diagnostic et carte du parcours",
+      "objective": "savoir d'où on part et voir tout le système",
+      "level": "intermédiaire",
+      "prerequisites": [],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Les bases du jazz manouche",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube-nocookie.com/embed/8ba1kdlrjlk",
+          "language": "fr",
+          "startSec": 586,
+          "why": "seule vidéo FR couvrant tout le socle"
+        },
+        {
+          "role": "secours",
+          "title": "Learn Gyspy Jazz : Guitar lesson",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=14--l_d2rro",
+          "language": "en",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "filmer 1 min de pompe improvisée + 1 min de gamme, noter 3 faiblesses, 10 min",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 1
+      },
+      "validation": "diagnostic écrit",
+      "commonErrors": [
+        "vouloir tout corriger d'un coup"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "frise des 9 modules",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "garder la vidéo-diagnostic pour comparer à 3 mois",
+        "noter tempo confortable réel au métronome"
+      ],
+      "mnemonic": "d'abord la photo, ensuite le film",
+      "miniTest": "rejouer le diagnostic sans regarder ses notes",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Diagnostic et carte du parcours », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Am6-Dm6 pompe libre, 90 bpm",
+        "tempo": 90,
+        "dureeMin": 3,
+        "consignes": [
+          "Jouer « comme on sait », filmer en souriant"
+        ],
+        "notionsRevisees": [],
+        "defiPlaisir": "Rejouer son morceau rock préféré en pompe"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L2",
+      "module": 0,
+      "order": 2,
+      "title": "Posture, tenue du médiator, beau son",
+      "objective": "son plein sans crispation",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L1"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Les astuces en Jazz manouche",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/playlist?list=PLUExMPmFbP3oyBSKB2W23j8sHeLnmk_kO",
+          "language": "fr",
+          "startSec": null,
+          "why": "ciblée et FR, mais ⚠ URL individuelle non vérifiée, passer par la playlist"
+        },
+        {
+          "role": "secours",
+          "title": "Learn Gypsy Jazz Manouche Guitar Tutorial | Ian Cruickshank",
+          "channel": "Ian Cruickshank",
+          "url": "https://www.youtube.com/watch?v=Lf4jD-78oPg",
+          "language": "en",
+          "startSec": 307,
+          "why": "médiator/cordes 05:07, MD 06:50, MG 08:34"
+        }
+      ],
+      "exercise": {
+        "description": "notes à vide en buté, 60→90 bpm, 5 min/jour",
+        "tempoStart": 60,
+        "tempoTarget": 90,
+        "minutes": 5
+      },
+      "validation": "son égal sur 6 cordes, épaules basses",
+      "commonErrors": [
+        "ancrer le poignet au chevalet, serrer le médiator"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "triangle pouce-index-médiator, main arrondie au-dessus des cordes",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "miroir ou vidéo téléphone de profil",
+        "médiator épais dès le début"
+      ],
+      "mnemonic": "main en cloche, médiator en cuillère",
+      "miniTest": "20 coups butés sans regarder, aucun accrochage",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Posture, tenue du médiator, beau son », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Cordes à vide sur métronome, 80 bpm",
+        "tempo": 80,
+        "dureeMin": 3,
+        "consignes": [
+          "Alterner sons doux/forts, yeux fermés"
+        ],
+        "notionsRevisees": [
+          "L1"
+        ],
+        "defiPlaisir": "Deviner la corde jouée les yeux fermés"
+      },
+      "notes": "URL individuelle non vérifiée, passer par la playlist. Sec : « Learn Gypsy Jazz Manouche Guitar Tutorial | Ian Cruickshank », EN, https://www.youtube.com/watch?v=Lf4jD-78oPg — médiator/cordes 05:07, MD 06:50, MG 08:34. Ex : notes à vide en buté, 60→90 bpm, 5 min/jour. Val : son égal sur 6 cordes, épaules basses. Err : ancrer le poignet au chevalet, serrer le médiator. Sch : triangle pouce-index-médiator, main arrondie au-dessus des cordes. Ast : miroir ou vidéo téléphone de profil ; médiator épais dès le début. Mné : « main en cloche, médiator en cuillère ». Test : 20 coups butés sans regarder, aucun accrochage URL individuelle des vidéos de la playlist non vérifiée dans le rapport : passer par la playlist."
+    },
+    {
+      "id": "L3",
+      "module": 0,
+      "order": 3,
+      "title": "Attaque butée (rest stroke) et poussée",
+      "objective": "le geste MD signature du style",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L2"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Right Hand - Pick Technique - Gypsy Jazz Guitar Lessons",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=zl8acVdYrdE",
+          "language": "en",
+          "startSec": 13,
+          "why": "progression MD pure, comme Horowitz"
+        },
+        {
+          "role": "secours",
+          "title": "Gypsy Jazz Technique: Right Hand & Left Hand",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=WZAtlLCSVFA",
+          "language": "fr",
+          "startSec": null,
+          "why": "détente 02:00, arpège noires tout-bas 08:06, croches 10:46, sweep doubles 19:58 (d'après masterclass Sébastien Giniaux)"
+        }
+      ],
+      "exercise": {
+        "description": "règle « changement de corde = coup bas », arpège Am6 lent 60→100 bpm croches, 10 min",
+        "tempoStart": 60,
+        "tempoTarget": 100,
+        "minutes": 10
+      },
+      "validation": "chaque bas repose sur la corde suivante, son rond",
+      "commonErrors": [
+        "alternate picking rock, petit geste de poignet seul"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "flèches ↓(buté) ↑(libre) ↓↓(poussée)",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "travailler cordes à vide les yeux fermés",
+        "exagérer l'amplitude puis réduire"
+      ],
+      "mnemonic": "le médiator tombe et se repose",
+      "miniTest": "arpège 2 octaves sans aucun coup haut en changeant de corde",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Attaque butée (rest stroke) et poussée », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Arpège Am6 en boucle, 80 bpm",
+        "tempo": 80,
+        "dureeMin": 3,
+        "consignes": [
+          "Que des coups bas en changeant de corde"
+        ],
+        "notionsRevisees": [
+          "L2"
+        ],
+        "defiPlaisir": "Accélérer jusqu'à « dérailler », redescendre"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L4",
+      "module": 0,
+      "order": 4,
+      "title": "Cordes, réglages, guitare",
+      "objective": "setup qui aide au lieu de freiner",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L3"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Learn Gypsy Jazz Manouche Guitar Tutorial | Ian Cruickshank",
+          "channel": "Ian Cruickshank",
+          "url": "https://www.youtube.com/watch?v=Lf4jD-78oPg",
+          "language": "en",
+          "startSec": 307,
+          "why": "médiator/cordes 05:07, MD 06:50, MG 08:34 Référence du rapport : vidéo de L2 réutilisée pour cette leçon."
+        }
+      ],
+      "exercise": {
+        "description": "comparer son avec 2 médiators, enregistrer",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "choix médiator + cordes noté",
+      "commonErrors": [
+        "acheter une guitare manouche avant la pompe"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "tableau cordes/action/médiator",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "changer les cordes avant de juger son son",
+        "noter la date dans l'appli"
+      ],
+      "mnemonic": "cordes neuves, oreilles neuves",
+      "miniTest": "identifier à l'aveugle médiator fin vs épais à l'enregistrement",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Cordes, réglages, guitare », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Même phrase, 2 médiators, 90 bpm",
+        "tempo": 90,
+        "dureeMin": 3,
+        "consignes": [
+          "Comparer en aveugle à l'enregistrement"
+        ],
+        "notionsRevisees": [
+          "L2",
+          "L3"
+        ],
+        "defiPlaisir": "Trouver son « son signature »"
+      },
+      "notes": "Aucune bonne vidéo dédiée FR trouvée : alternative = Ian Cruickshank 05:07 (ci-dessus) + playlist Martin n°8 médiator. Savoir : cordes type Argentine 10-45/11-46 (Franki Flb déclare utiliser Savarez Argentine 1510), action plutôt haute, médiator 1-3 mm ; une folk/électrique convient pour apprendre, la Selmer n'est pas un prérequis. Ex : comparer son avec 2 médiators, enregistrer. Val : choix médiator + cordes noté. Err : acheter une guitare manouche avant la pompe. Sch : tableau cordes/action/médiator. Ast : changer les cordes avant de juger son son ; noter la date dans l'appli. Mné : « cordes neuves, oreilles neuves ». Test : identifier à l'aveugle médiator fin vs épais à l'enregistrement Lacune connue : aucune bonne vidéo dédiée FR posture/cordes/réglages trouvée ; alternative du rapport réutilisée."
+    },
+    {
+      "id": "R0",
+      "module": 0,
+      "order": 5,
+      "title": "Révision du module 0 — Diagnostic, posture, médiator, attaque butée, son",
+      "objective": "Tout revoir du chapitre en circuit, vérifier les validations et jouer en réutilisant toutes les notions du module.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "videos": [
+        {
+          "role": "secours",
+          "title": "Les bases du jazz manouche",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube-nocookie.com/embed/8ba1kdlrjlk",
+          "language": "fr",
+          "startSec": 586,
+          "why": "seule vidéo FR couvrant tout le socle À reparcourir pour la révision du module 0 (L1)."
+        },
+        {
+          "role": "secours",
+          "title": "Les astuces en Jazz manouche",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/playlist?list=PLUExMPmFbP3oyBSKB2W23j8sHeLnmk_kO",
+          "language": "fr",
+          "startSec": null,
+          "why": "ciblée et FR, mais ⚠ URL individuelle non vérifiée, passer par la playlist À reparcourir pour la révision du module 0 (L2)."
+        },
+        {
+          "role": "secours",
+          "title": "Right Hand - Pick Technique - Gypsy Jazz Guitar Lessons",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=zl8acVdYrdE",
+          "language": "en",
+          "startSec": 13,
+          "why": "progression MD pure, comme Horowitz À reparcourir pour la révision du module 0 (L3)."
+        }
+      ],
+      "exercise": {
+        "description": "Circuit de révision : L1 Diagnostic et carte du parcours — diagnostic écrit ; L2 Posture, tenue du médiator, beau son — son égal sur 6 cordes, épaules basses ; L3 Attaque butée (rest stroke) et poussée — chaque bas repose sur la corde suivante, son rond ; L4 Cordes, réglages, guitare — choix médiator + cordes noté",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 30
+      },
+      "validation": "Checklist du module validée : Diagnostic et carte du parcours ; Posture, tenue du médiator, beau son ; Attaque butée (rest stroke) et poussée ; Cordes, réglages, guitare. Passer au module suivant seulement si chaque validation est tenue proprement ; sinon retravailler la leçon correspondante.",
+      "commonErrors": [
+        "Passer au module suivant avec une validation non tenue",
+        "Réviser en relisant seulement, sans jouer ni s'enregistrer"
+      ],
+      "visualSchema": {
+        "type": "positionMap",
+        "title": "photo mentale « main droite flottante, poignet cassé, médiator épais (1-3 mm) » ; trajectoire du médiator : bas-buté sur corde suivante / haut libre / poussée (sweep). Carte : cordes à vide comme terrain d'entraînement MD seule",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "Revoir les schémas du module avant de jouer",
+        "S'enregistrer sur le circuit complet et noter un seul défaut à corriger",
+        "Finir par le moment jeu de synthèse, sans note"
+      ],
+      "mnemonic": "Revoir, rejouer, repartir",
+      "miniTest": "Auto-test global du module : tempos, formes, harmonie et oreille, sans regarder les solutions avant l'essai.",
+      "earFirst": "Écouter et chanter les phrases clés du module, les rejouer à l'oreille, puis vérifier sur les schémas.",
+      "funMoment": {
+        "grille": "Grille ou boucle de synthèse du module",
+        "tempo": null,
+        "dureeMin": 5,
+        "consignes": [
+          "Improviser en réutilisant toutes les notions du chapitre et des précédents",
+          "Alterner pompe et solo si le module s'y prête"
+        ],
+        "notionsRevisees": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "defiPlaisir": "Enregistrer sa version de synthèse du chapitre"
+      },
+      "notes": "Leçon de révision construite à partir du contenu du module ; vidéos réutilisées depuis les leçons du module, aucune URL nouvelle."
+    },
+    {
+      "id": "L5",
+      "module": 1,
+      "order": 6,
+      "title": "Pompe de base 4/4",
+      "objective": "groove régulier, accords courts",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L4"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Gypsy Jazz Rhythm Guitar Lesson - La Pompe Jazz Manouche",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=svDs-iCBN4M",
+          "language": "fr",
+          "startSec": 65,
+          "why": "7 rythmes en une vidéo chapitrée"
+        },
+        {
+          "role": "secours",
+          "title": "La POMPE MANOUCHE à la GUITARE - Apprendre FACILEMENT sur MINOR SWING",
+          "channel": "Eric Legaud",
+          "url": "https://www.youtube.com/watch?v=VbBBpfOZ0z0",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "Am6-Dm6, 80→140 bpm, 10 min, métronome sur 2 et 4",
+        "tempoStart": 80,
+        "tempoTarget": 140,
+        "minutes": 10
+      },
+      "validation": "3 min sans dériver, MG relâche après chaque coup",
+      "commonErrors": [
+        "frapper fort au lieu de rebondir, accords qui traînent"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "1-2-3-4, 2/4 en gras",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "cordes étouffées d'abord",
+        "s'enregistrer et taper du pied à l'écoute"
+      ],
+      "mnemonic": "boum-TCHAK, boum-TCHAK",
+      "miniTest": "pompe 2 min, le métronome coupé 4 mesures, retomber juste",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Pompe de base 4/4 », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Am6-Dm6, 100-130 bpm",
+        "tempo": 100,
+        "dureeMin": 3,
+        "consignes": [
+          "Pompe + chanter une mélodie inventée"
+        ],
+        "notionsRevisees": [
+          "L3"
+        ],
+        "defiPlaisir": "Tenir 3 min sans regarder le manche"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L6",
+      "module": 1,
+      "order": 7,
+      "title": "Les 7 accords essentiels (6, 9, m6, dim)",
+      "objective": "vocabulaire d'accords manouche",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L5"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Les 7 ACCORDS jazz manouche à connaître",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=n5LzCPlqnL4",
+          "language": "fr",
+          "startSec": null,
+          "why": "diagrammes + fiche résumé"
+        },
+        {
+          "role": "secours",
+          "title": "Gypsy jazz chords",
+          "channel": "Martin Gioani",
+          "url": "https://youtu.be/kHS-ScaE-rQ?list=PLUExMPmFbP3oyBSKB2W23j8sHeLnmk_kO",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "chaque forme en 3 tonalités, pompe 90 bpm",
+        "tempoStart": 90,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "nommer l'accord par sa basse sans hésiter",
+      "commonErrors": [
+        "formes jazz maj7/m7 au lieu de 6/m6"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "planche des 7 formes, basse en rouge",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "apprendre par famille (corde 6 puis corde 5)",
+        "dire le nom à voix haute en déplaçant"
+      ],
+      "mnemonic": "la basse baptise l'accord",
+      "miniTest": "tirer 5 accords au hasard, les placer en <3 s",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Les 7 accords essentiels (6, 9, m6, dim) », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Enchaînement libre des 7 formes, 90 bpm",
+        "tempo": 90,
+        "dureeMin": 3,
+        "consignes": [
+          "Tirer les accords au hasard (dés/cartes)"
+        ],
+        "notionsRevisees": [
+          "L5"
+        ],
+        "defiPlaisir": "Enchaîner les 7 en moins de 30 s"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L7",
+      "module": 1,
+      "order": 8,
+      "title": "Formes à 3 notes, pouce, conduite des voix",
+      "objective": "accords compacts type Django, déplacements doux",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L6"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Jouer en accords sur 3 cordes dans le style de Django (sur Bb et Am)",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=nYPzgJ1Xarc",
+          "language": "fr",
+          "startSec": null,
+          "why": "I, V, I° sur 3 cordes aiguës, applicable Les Yeux Noirs/Blues en mineur/Daphné. Sec : « 7 E7 Chords for Gypsy Jazz », Robin Nolan, EN, https://www.youtube.com/watch?v=TcFpC_1sjw8 (voicings dont tierce/septième à la basse, Biréli)"
+        },
+        {
+          "role": "secours",
+          "title": "7 E7 Chords for Gypsy Jazz",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=TcFpC_1sjw8",
+          "language": "en",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "enchaîner I-V-I° en gardant une note commune, 80→120 bpm",
+        "tempoStart": 80,
+        "tempoTarget": 120,
+        "minutes": 10
+      },
+      "validation": "basse qui marche par pas conjoints",
+      "commonErrors": [
+        "sauter de position à chaque accord"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "3 notes = 3 fonctions possibles selon la basse",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "visualiser la note commune comme pivot",
+        "travailler pouce lentement, sans forcer l'articulation"
+      ],
+      "mnemonic": "petit accord, grand voyage",
+      "miniTest": "même enchaînement dans 3 tonalités sans regarder les diagrammes",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Formes à 3 notes, pouce, conduite des voix », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "I-V-I° en Bb puis Am, 100 bpm",
+        "tempo": 100,
+        "dureeMin": 3,
+        "consignes": [
+          "Garder une note commune, « glisser »"
+        ],
+        "notionsRevisees": [
+          "L6"
+        ],
+        "defiPlaisir": "Même jeu dans 3 tonalités"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L8",
+      "module": 1,
+      "order": 9,
+      "title": "Variantes de pompe, relances, fins de grille",
+      "objective": "respirer avec le soliste, conclure proprement (point fort des méthodes : endings/count-in)",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L7"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Gypsy Jazz Rhythm Guitar Lesson - La Pompe Jazz Manouche",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=svDs-iCBN4M",
+          "language": "fr",
+          "startSec": null,
+          "why": "7 rythmes en une vidéo chapitrée Référence du rapport : vidéo de L5 réutilisée pour cette leçon."
+        }
+      ],
+      "exercise": {
+        "description": "Minor Swing, varier pompe chaque chorus, 120 bpm",
+        "tempoStart": 120,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "3 variantes audibles à l'enregistrement",
+      "commonErrors": [
+        "pompe identique 5 minutes, trop fort sous le solo"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "carte « intro / pompe / relance / fin »",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "baisser le volume de 30 % quand on « solote » en playback",
+        "compter le décompte à voix haute"
+      ],
+      "mnemonic": "la pompe est une batterie qui écoute",
+      "miniTest": "finir un chorus exactement sur le 1, sans coup en trop",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Variantes de pompe, relances, fins de grille », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Minor Swing playback, 140 bpm",
+        "tempo": 140,
+        "dureeMin": 3,
+        "consignes": [
+          "Changer de variante chaque chorus"
+        ],
+        "notionsRevisees": [
+          "L5",
+          "L6",
+          "L7"
+        ],
+        "defiPlaisir": "Finir exactement sur le 1, bras levé"
+      },
+      "notes": "vidéos playlist sans URL individuelle vérifiée. Ex : Minor Swing, varier pompe chaque chorus, 120 bpm. Val : 3 variantes audibles à l'enregistrement. Err : pompe identique 5 minutes, trop fort sous le solo. Sch : carte « intro / pompe / relance / fin ». Ast : baisser le volume de 30 % quand on « solote » en playback ; compter le décompte à voix haute. Mné : « la pompe est une batterie qui écoute ». Test : finir un chorus exactement sur le 1, sans coup en trop Vidéos de playlist sans URL individuelle vérifiée dans le rapport."
+    },
+    {
+      "id": "L9",
+      "module": 1,
+      "order": 10,
+      "title": "Valse manouche",
+      "objective": "pompe 3/4",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L8"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Gypsy Jazz Rhythm Guitar Lesson - La Pompe Jazz Manouche",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=svDs-iCBN4M",
+          "language": "fr",
+          "startSec": 1006,
+          "why": "7 rythmes en une vidéo chapitrée Référence du rapport : vidéo de L5 réutilisée pour cette leçon."
+        },
+        {
+          "role": "backing",
+          "title": "Indifférence (190 bpm) - Gypsy jazz Backing track",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=54ypt677HT4&list=RDGMEMTmC-2iNKH_l8gQ1LHo9FeQ",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "secours",
+          "title": "Indifférence (valse de Tony Murena)",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=Ckj7kG6JdoM",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "basse-accord-accord, 120→180 bpm à la noire",
+        "tempoStart": 120,
+        "tempoTarget": 180,
+        "minutes": 10
+      },
+      "validation": "2 min régulières",
+      "commonErrors": [
+        "jouer 4/4 déguisé"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "triangle 1-2-3",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "compter « 1-2-3 » en marchant",
+        "accent léger sur 1 seulement"
+      ],
+      "mnemonic": "boum-tchak-tchak",
+      "miniTest": "passer pompe 4/4 → valse sans perdre le tempo",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Valse manouche », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Am-Dm-E7 en 3/4, 140 bpm",
+        "tempo": 140,
+        "dureeMin": 3,
+        "consignes": [
+          "Valse en marchant dans la pièce"
+        ],
+        "notionsRevisees": [
+          "L5"
+        ],
+        "defiPlaisir": "Passer 4/4→3/4 sans perdre le tempo"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L10",
+      "module": 1,
+      "order": 11,
+      "title": "Boléro et bossa manouche (+ rumba/csardas en repérage)",
+      "objective": "rythmes latins du répertoire",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L9"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Gypsy Jazz Rhythm Guitar Lesson - La Pompe Jazz Manouche",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=svDs-iCBN4M",
+          "language": "fr",
+          "startSec": 695,
+          "why": "7 rythmes en une vidéo chapitrée Référence du rapport : vidéo de L5 réutilisée pour cette leçon."
+        },
+        {
+          "role": "secours",
+          "title": "La rythmique bossa manouche : plusieurs façons de la jouer",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=yY-Ubq0tE3A",
+          "language": "fr",
+          "startSec": null,
+          "why": "technique courante 0:41, relâché MG 1:55, palm muting 2:40, Bossa Dorado 4:51"
+        }
+      ],
+      "exercise": {
+        "description": "grille Am-Dm-E7 en bossa puis boléro, 90→130 bpm",
+        "tempoStart": 90,
+        "tempoTarget": 130,
+        "minutes": 10
+      },
+      "validation": "les deux grooves distinguables à l'aveugle",
+      "commonErrors": [
+        "bossa brésilienne au lieu de manouche"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "motif rythmique en grille 8 cases",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "frapper le motif sur la cuisse avant la guitare",
+        "lenteur d'abord"
+      ],
+      "mnemonic": "bossa = vague, boléro = pas",
+      "miniTest": "enchaîner pompe/bossa/boléro sur la même grille",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Boléro et bossa manouche (+ rumba/csardas en repérage) », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Même grille, 3 rythmes, 110 bpm",
+        "tempo": 110,
+        "dureeMin": 3,
+        "consignes": [
+          "« Voyage » pompe→bossa→boléro"
+        ],
+        "notionsRevisees": [
+          "L5",
+          "L9"
+        ],
+        "defiPlaisir": "Faire deviner le rythme à l'enregistrement"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L11",
+      "module": 1,
+      "order": 12,
+      "title": "Pompe en situation : accompagner un playback entier",
+      "objective": "tenir 3 minutes comme en jam",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L10"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Minor Swing (160 bpm) (Old Style) - Gypsy jazz Backing track",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=UGCxrt7Gcb4",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "secours",
+          "title": "Minor Swing (160 bpm) (Old Style) - Gypsy jazz Backing track",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=60lTjmZoDjA",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "accompagner sans solo, puis en baissant le volume",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "aucun arrêt, fins propres",
+      "commonErrors": [
+        "accélérer dans les passages faciles"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "grille 16 mesures affichée",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "jouer « pour » un soliste imaginaire",
+        "enregistrer et noter 1 seul défaut à corriger"
+      ],
+      "mnemonic": "tenir la maison",
+      "miniTest": "3 chorus, écart métronome <2 bpm ressenti",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Pompe en situation : accompagner un playback entier », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Backing Minor Swing 160",
+        "tempo": null,
+        "dureeMin": 3,
+        "consignes": [
+          "Accompagner comme en jam, nuances"
+        ],
+        "notionsRevisees": [
+          "L5",
+          "L6",
+          "L7",
+          "L8"
+        ],
+        "defiPlaisir": "Chorus entier en baissant le volume de moitié"
+      },
+      "notes": ""
+    },
+    {
+      "id": "R1",
+      "module": 1,
+      "order": 13,
+      "title": "Révision du module 1 — La pompe et les accords",
+      "objective": "Tout revoir du chapitre en circuit, vérifier les validations et jouer en réutilisant toutes les notions du module.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L5",
+        "L6",
+        "L7",
+        "L8",
+        "L9",
+        "L10",
+        "L11"
+      ],
+      "videos": [
+        {
+          "role": "secours",
+          "title": "Gypsy Jazz Rhythm Guitar Lesson - La Pompe Jazz Manouche",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=svDs-iCBN4M",
+          "language": "fr",
+          "startSec": 65,
+          "why": "7 rythmes en une vidéo chapitrée À reparcourir pour la révision du module 1 (L5)."
+        },
+        {
+          "role": "secours",
+          "title": "Les 7 ACCORDS jazz manouche à connaître",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=n5LzCPlqnL4",
+          "language": "fr",
+          "startSec": null,
+          "why": "diagrammes + fiche résumé À reparcourir pour la révision du module 1 (L6)."
+        },
+        {
+          "role": "secours",
+          "title": "Jouer en accords sur 3 cordes dans le style de Django (sur Bb et Am)",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=nYPzgJ1Xarc",
+          "language": "fr",
+          "startSec": null,
+          "why": "I, V, I° sur 3 cordes aiguës, applicable Les Yeux Noirs/Blues en mineur/Daphné. Sec : « 7 E7 Chords for Gypsy Jazz », Robin Nolan, EN, https://www.youtube.com/watch?v=TcFpC_1sjw8 (voicings dont tierce/septième à la basse, Biréli) À reparcourir pour la révision du module 1 (L7)."
+        }
+      ],
+      "exercise": {
+        "description": "Circuit de révision : L5 Pompe de base 4/4 — 3 min sans dériver, MG relâche après chaque coup ; L6 Les 7 accords essentiels (6, 9, m6, dim) — nommer l'accord par sa basse sans hésiter ; L7 Formes à 3 notes, pouce, conduite des voix — basse qui marche par pas conjoints ; L8 Variantes de pompe, relances, fins de grille — 3 variantes audibles à l'enregistrement ; L9 Valse manouche — 2 min régulières ; L10 Boléro et bossa manouche (+ rumba/csardas en repérage) — les deux grooves distinguables à l'aveugle ; L11 Pompe en situation : accompagner un playback entier — aucun arrêt, fins propres",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 30
+      },
+      "validation": "Checklist du module validée : Pompe de base 4/4 ; Les 7 accords essentiels (6, 9, m6, dim) ; Formes à 3 notes, pouce, conduite des voix ; Variantes de pompe, relances, fins de grille ; Valse manouche ; Boléro et bossa manouche (+ rumba/csardas en repérage) ; Pompe en situation : accompagner un playback entier. Passer au module suivant seulement si chaque validation est tenue proprement ; sinon retravailler la leçon correspondante.",
+      "commonErrors": [
+        "Passer au module suivant avec une validation non tenue",
+        "Réviser en relisant seulement, sans jouer ni s'enregistrer"
+      ],
+      "visualSchema": {
+        "type": "positionMap",
+        "title": "2 familles déplaçables — basse corde 6 (pouce possible) et basse corde 5 ; formes 6, 6/9, m6, 9, dim7 (répétée tous les 3 frettes) ; grille-pompe « boum-tchak » 2 et 4 accentués. Connexion : même forme transposée = nouvel accord, la basse donne le nom",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "Revoir les schémas du module avant de jouer",
+        "S'enregistrer sur le circuit complet et noter un seul défaut à corriger",
+        "Finir par le moment jeu de synthèse, sans note"
+      ],
+      "mnemonic": "Revoir, rejouer, repartir",
+      "miniTest": "Auto-test global du module : tempos, formes, harmonie et oreille, sans regarder les solutions avant l'essai.",
+      "earFirst": "Écouter et chanter les phrases clés du module, les rejouer à l'oreille, puis vérifier sur les schémas.",
+      "funMoment": {
+        "grille": "Grille ou boucle de synthèse du module",
+        "tempo": null,
+        "dureeMin": 5,
+        "consignes": [
+          "Improviser en réutilisant toutes les notions du chapitre et des précédents",
+          "Alterner pompe et solo si le module s'y prête"
+        ],
+        "notionsRevisees": [
+          "L5",
+          "L6",
+          "L7",
+          "L8",
+          "L9",
+          "L10",
+          "L11"
+        ],
+        "defiPlaisir": "Enregistrer sa version de synthèse du chapitre"
+      },
+      "notes": "Leçon de révision construite à partir du contenu du module ; vidéos réutilisées depuis les leçons du module, aucune URL nouvelle."
+    },
+    {
+      "id": "L12",
+      "module": 2,
+      "order": 14,
+      "title": "II-V-I majeur",
+      "objective": "la cadence reine et ses voicings manouche",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L11"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "The Most Important Gypsy Jazz Chord Progression (2-5-1)",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=yNL_WmLnfb8",
+          "language": "en",
+          "startSec": 52,
+          "why": "principe 00:52, option 1 01:32, option 2 04:40, en Sol 08:00. Sec : « Django's Challenging II-V-I Lick », Yaakov Hoter, EN, https://www.youtube.com/watch?v=oBqREMb8OUU"
+        },
+        {
+          "role": "secours",
+          "title": "Django's Challenging II-V-I Lick",
+          "channel": "Yaakov Hoter",
+          "url": "https://www.youtube.com/watch?v=oBqREMb8OUU",
+          "language": "en",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "Dm7-G7-C6 en pompe puis arpèges, 90→140 bpm, 3 tonalités",
+        "tempoStart": 90,
+        "tempoTarget": 140,
+        "minutes": 10
+      },
+      "validation": "entendre la résolution avant de la jouer",
+      "commonErrors": [
+        "rester en position unique"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "3 cases, flèches descendantes de quintes",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "chanter la tierce de chaque accord",
+        "transposer par le schéma, pas par les notes"
+      ],
+      "mnemonic": "II prépare, V tend, I repose",
+      "miniTest": "II-V-I dans 4 tonalités sans diagramme",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « II-V-I majeur », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Dm7-G7-C6 boucle, 110 bpm",
+        "tempo": 110,
+        "dureeMin": 3,
+        "consignes": [
+          "Improviser avec 3 notes seulement"
+        ],
+        "notionsRevisees": [
+          "L6",
+          "L7"
+        ],
+        "defiPlaisir": "Résoudre toujours sur la tierce"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L13",
+      "module": 2,
+      "order": 15,
+      "title": "II-V-I mineur",
+      "objective": "m7b5-7-m6, cœur du style",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L12"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "II–V–I mineur : 6 exemples pour improviser avec JazzBricks",
+          "channel": "Yvon Demol",
+          "url": "https://www.youtube.com/watch?v=STHQFeC-ObA",
+          "language": "fr",
+          "startSec": 243,
+          "why": "arpèges 04:03, résolution m6 12:31, mineure mélodique 13:31. Sec : « Minor ii-V-i Arpeggios in Am | C Shape (CAGED) », EN/ES, https://www.youtube.com/watch?v=WzhRfkVHKNQ — formes reliées sans saut, échelle de tempo 50→100 bpm par chapitres,"
+        },
+        {
+          "role": "secours",
+          "title": "Minor ii-V-i Arpeggios in Am | C Shape (CAGED)",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=WzhRfkVHKNQ",
+          "language": "en",
+          "startSec": null,
+          "why": "formes reliées sans saut, échelle de tempo 50→100 bpm par chapitres, notes/intervalles affichés : parfait profil visuel"
+        }
+      ],
+      "exercise": {
+        "description": "Bm7b5-E7-Am6 pompe + arpège, 70→120 bpm",
+        "tempoStart": 70,
+        "tempoTarget": 120,
+        "minutes": 10
+      },
+      "validation": "résolution sur la sixte entendue",
+      "commonErrors": [
+        "conclure en m7"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "même zone du manche, 3 formes emboîtées",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "repérer le demi-ton 7e du II → tierce du V"
+      ],
+      "mnemonic": "le m6 est la signature",
+      "miniTest": "enchaîner les 3 arpèges dans une seule position",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « II-V-I mineur », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Bm7b5-E7-Am6, 90 bpm",
+        "tempo": 90,
+        "dureeMin": 3,
+        "consignes": [
+          "Arpèges en question-réponse avec soi-même"
+        ],
+        "notionsRevisees": [
+          "L12"
+        ],
+        "defiPlaisir": "Finir chaque phrase sur la sixte"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L14",
+      "module": 2,
+      "order": 16,
+      "title": "Rhythm changes / anatole",
+      "objective": "I-VI-II-V et pont en dominantes",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L13"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Cool Gypsy Jazz Chords for Rhythm Changes",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=WWRtH8OsszM",
+          "language": "en",
+          "startSec": null,
+          "why": "fin de A de Daphné, basse descendante D-D7/C-G/B-Gm/Bb. Sec : Martin Gioani L1 EN, Daphné 31:37"
+        }
+      ],
+      "exercise": {
+        "description": "A de Swing 42/Daphné en pompe 120→180 bpm",
+        "tempoStart": 120,
+        "tempoTarget": 180,
+        "minutes": 10
+      },
+      "validation": "pont joué sans se perdre",
+      "commonErrors": [
+        "confondre A et pont"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "carte AABA 32 mesures",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "colorer le pont différemment dans l'appli",
+        "chanter les basses"
+      ],
+      "mnemonic": "A tourne, B voyage",
+      "miniTest": "annoncer « pont ! » à voix haute au bon moment en jouant",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Rhythm changes / anatole », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "A de Daphné, 140 bpm",
+        "tempo": 140,
+        "dureeMin": 3,
+        "consignes": [
+          "Pompe + annoncer « pont ! » à voix haute"
+        ],
+        "notionsRevisees": [
+          "L12"
+        ],
+        "defiPlaisir": "Chorus sans se perdre au pont"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L15",
+      "module": 2,
+      "order": 17,
+      "title": "Blues manouche (majeur et mineur)",
+      "objective": "transposer son blues rock en langage Django",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L14"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Minor Blues Django Reinhardt Licks",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=_bdL1KWDvRE",
+          "language": "fr",
+          "startSec": null,
+          "why": "plan à 160 bpm 01:45, versions 02:04→15:50, réutilisation autres tonalités. Sec : « The Django Blues Scale », Robin Nolan, EN, https://www.youtube.com/watch?v=oXm-DJGIwKA"
+        },
+        {
+          "role": "secours",
+          "title": "The Django Blues Scale",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=oXm-DJGIwKA",
+          "language": "en",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "grille blues mineur 12 mesures, arpèges m6, 90→140 bpm",
+        "tempoStart": 90,
+        "tempoTarget": 140,
+        "minutes": 10
+      },
+      "validation": "chorus sans pentatonique rock",
+      "commonErrors": [
+        "bends partout, phrasé binaire"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "grille 12 mesures + notes cibles",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "garder 1 lick blues connu et le « manouchiser » (buté + chromatisme)"
+      ],
+      "mnemonic": "même blues, autre accent",
+      "miniTest": "chorus entier en noires/croches swing uniquement",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Blues manouche (majeur et mineur) », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Blues mineur 12 mesures, 110 bpm",
+        "tempo": 110,
+        "dureeMin": 3,
+        "consignes": [
+          "1 lick rock « manouchisé » par chorus"
+        ],
+        "notionsRevisees": [
+          "L5",
+          "L13"
+        ],
+        "defiPlaisir": "Chorus sans pentatonique"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L16",
+      "module": 2,
+      "order": 18,
+      "title": "Cadence andalouse et substitutions diminuées",
+      "objective": "tensions chromatiques typiques",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L15"
+      ],
+      "videos": [
+        {
+          "role": "secours",
+          "title": "Andalusian Cadence Backing Track in Am - Am G F E - 90bpm",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=5j0BTbW7wsk",
+          "language": "en",
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "principale",
+          "title": "3 guitar parts in the style of Biréli Lagrène",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=7JnUbYivRT0",
+          "language": "en",
+          "startSec": null,
+          "why": "résolution A7→Dm6 00:25, encadrements 01:57, diminué descendant 03:56"
+        }
+      ],
+      "exercise": {
+        "description": "Am6-G6-F6-E7 pompe + dim de passage, 80→120 bpm",
+        "tempoStart": 80,
+        "tempoTarget": 120,
+        "minutes": 10
+      },
+      "validation": "placer un dim entre deux accords",
+      "commonErrors": [
+        "dim au hasard"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "escalier descendant + pont dim",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "le dim se répète tous les 3 frettes : une forme = 4 accords"
+      ],
+      "mnemonic": "le diminué est un escalier",
+      "miniTest": "même forme dim nommée 4 façons",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Cadence andalouse et substitutions diminuées », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Am-G-F-E7, 90 bpm",
+        "tempo": 90,
+        "dureeMin": 3,
+        "consignes": [
+          "Placer un dim surprise"
+        ],
+        "notionsRevisees": [
+          "L13"
+        ],
+        "defiPlaisir": "Même dim aux 4 positions"
+      },
+      "notes": "Pas de leçon manouche dédiée trouvée pour l'andalouse : Vid de secours assumée « Andalusian Cadence Backing Track in Am - Am G F E - 90bpm », EN, https://www.youtube.com/watch?v=5j0BTbW7wsk (backing, gammes indiquées). Vid diminué : « 3 guitar parts in the style of Biréli Lagrène », EN, https://www.youtube.com/watch?v=7JnUbYivRT0 — résolution A7→Dm6 00:25, encadrements 01:57, diminué descendant 03:56. Ex : Am6-G6-F6-E7 pompe + dim de passage, 80→120 bpm. Val : placer un dim entre deux accords. Err : dim au hasard. Sch : escalier descendant + pont dim. Ast : le dim se répète tous les 3 frettes : une forme = 4 accords. Mné : « le diminué est un escalier ». Test : même forme dim nommée 4 façons Lacune connue : pas de leçon manouche dédiée à la cadence andalouse ; backing de secours assumé + exercice maison."
+    },
+    {
+      "id": "L17",
+      "module": 2,
+      "order": 19,
+      "title": "Lire une grille et la mémoriser",
+      "objective": "ne plus dépendre du papier",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L16"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Coquette : Melody",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=nWTkwjkTLpk",
+          "language": "fr",
+          "startSec": null,
+          "why": "mélodie + notes de grille (F°/D° fin de E, Em7 ou A7 mesure 3). Sec : playlist Martin « Comment apprendre un thème de jazz » (URL individuelle non vérifiée)"
+        }
+      ],
+      "exercise": {
+        "description": "mémoriser une grille par blocs de 4 mesures",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "grille récitée sans guitare",
+      "commonErrors": [
+        "apprendre mesure par mesure sans forme"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "grille-blocs colorés A/B",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "travail sans guitare dans les transports",
+        "chanter les fondamentales"
+      ],
+      "mnemonic": "4 mesures = 1 phrase",
+      "miniTest": "écrire la grille de mémoire, 0 erreur",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Lire une grille et la mémoriser », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Coquette A, 130 bpm",
+        "tempo": 130,
+        "dureeMin": 3,
+        "consignes": [
+          "Pompe en récitant la grille"
+        ],
+        "notionsRevisees": [
+          "L14"
+        ],
+        "defiPlaisir": "Grille écrite de mémoire après le jeu"
+      },
+      "notes": ""
+    },
+    {
+      "id": "R2",
+      "module": 2,
+      "order": 20,
+      "title": "Révision du module 2 — Harmonie manouche",
+      "objective": "Tout revoir du chapitre en circuit, vérifier les validations et jouer en réutilisant toutes les notions du module.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L12",
+        "L13",
+        "L14",
+        "L15",
+        "L16",
+        "L17"
+      ],
+      "videos": [
+        {
+          "role": "secours",
+          "title": "The Most Important Gypsy Jazz Chord Progression (2-5-1)",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=yNL_WmLnfb8",
+          "language": "en",
+          "startSec": 52,
+          "why": "principe 00:52, option 1 01:32, option 2 04:40, en Sol 08:00. Sec : « Django's Challenging II-V-I Lick », Yaakov Hoter, EN, https://www.youtube.com/watch?v=oBqREMb8OUU À reparcourir pour la révision du module 2 (L12)."
+        },
+        {
+          "role": "secours",
+          "title": "II–V–I mineur : 6 exemples pour improviser avec JazzBricks",
+          "channel": "Yvon Demol",
+          "url": "https://www.youtube.com/watch?v=STHQFeC-ObA",
+          "language": "fr",
+          "startSec": 243,
+          "why": "arpèges 04:03, résolution m6 12:31, mineure mélodique 13:31. Sec : « Minor ii-V-i Arpeggios in Am | C Shape (CAGED) », EN/ES, https://www.youtube.com/watch?v=WzhRfkVHKNQ — formes reliées sans saut, échelle de tempo 50→100 bpm par chapitres, À reparcourir pour la révision du module 2 (L13)."
+        },
+        {
+          "role": "secours",
+          "title": "Cool Gypsy Jazz Chords for Rhythm Changes",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=WWRtH8OsszM",
+          "language": "en",
+          "startSec": null,
+          "why": "fin de A de Daphné, basse descendante D-D7/C-G/B-Gm/Bb. Sec : Martin Gioani L1 EN, Daphné 31:37 À reparcourir pour la révision du module 2 (L14)."
+        }
+      ],
+      "exercise": {
+        "description": "Circuit de révision : L12 II-V-I majeur — entendre la résolution avant de la jouer ; L13 II-V-I mineur — résolution sur la sixte entendue ; L14 Rhythm changes / anatole — pont joué sans se perdre ; L15 Blues manouche (majeur et mineur) — chorus sans pentatonique rock ; L16 Cadence andalouse et substitutions diminuées — placer un dim entre deux accords ; L17 Lire une grille et la mémoriser — grille récitée sans guitare",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 30
+      },
+      "validation": "Checklist du module validée : II-V-I majeur ; II-V-I mineur ; Rhythm changes / anatole ; Blues manouche (majeur et mineur) ; Cadence andalouse et substitutions diminuées ; Lire une grille et la mémoriser. Passer au module suivant seulement si chaque validation est tenue proprement ; sinon retravailler la leçon correspondante.",
+      "commonErrors": [
+        "Passer au module suivant avec une validation non tenue",
+        "Réviser en relisant seulement, sans jouer ni s'enregistrer"
+      ],
+      "visualSchema": {
+        "type": "positionMap",
+        "title": "cartes de grilles (16/32 mesures, AABA), flèches II→V→I, anatole I-VI-II-V, cadence andalouse i-bVII-bVI-V, diminué = pont chromatique",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "Revoir les schémas du module avant de jouer",
+        "S'enregistrer sur le circuit complet et noter un seul défaut à corriger",
+        "Finir par le moment jeu de synthèse, sans note"
+      ],
+      "mnemonic": "Revoir, rejouer, repartir",
+      "miniTest": "Auto-test global du module : tempos, formes, harmonie et oreille, sans regarder les solutions avant l'essai.",
+      "earFirst": "Écouter et chanter les phrases clés du module, les rejouer à l'oreille, puis vérifier sur les schémas.",
+      "funMoment": {
+        "grille": "Grille ou boucle de synthèse du module",
+        "tempo": null,
+        "dureeMin": 5,
+        "consignes": [
+          "Improviser en réutilisant toutes les notions du chapitre et des précédents",
+          "Alterner pompe et solo si le module s'y prête"
+        ],
+        "notionsRevisees": [
+          "L12",
+          "L13",
+          "L14",
+          "L15",
+          "L16",
+          "L17"
+        ],
+        "defiPlaisir": "Enregistrer sa version de synthèse du chapitre"
+      },
+      "notes": "Leçon de révision construite à partir du contenu du module ; vidéos réutilisées depuis les leçons du module, aucune URL nouvelle."
+    },
+    {
+      "id": "L18",
+      "module": 3,
+      "order": 21,
+      "title": "Arpèges de base sur Minor Swing",
+      "objective": "dessiner chaque accord",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L17"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Use This Simple Arpeggio Exercise To Improve Your Gypsy Jazz Solos",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=Y1cFXbQKz4c",
+          "language": "en",
+          "startSec": null,
+          "why": "accords/arpèges Am-Dm-E7 0:45, exercice 2:30, backing 6:45, espace/swing 8:48"
+        }
+      ],
+      "exercise": {
+        "description": "arpège descendant/ascendant par accord, 80→140 bpm",
+        "tempoStart": 80,
+        "tempoTarget": 140,
+        "minutes": 10
+      },
+      "validation": "chorus d'arpèges seul, en rythme",
+      "commonErrors": [
+        "courir les gammes"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "3 formes Am/Dm/E7 même zone",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "commencer l'arpège par la tierce ou la sixte, pas toujours la tonique"
+      ],
+      "mnemonic": "l'arpège est l'accord qui marche",
+      "miniTest": "chorus en ne jouant que tierces et sixtes",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Arpèges de base sur Minor Swing », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Backing Minor Swing, 140 bpm",
+        "tempo": 140,
+        "dureeMin": 3,
+        "consignes": [
+          "Chorus d'arpèges seuls, rythmes libres"
+        ],
+        "notionsRevisees": [
+          "L5",
+          "L13"
+        ],
+        "defiPlaisir": "Ne jouer que tierces et sixtes"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L19",
+      "module": 3,
+      "order": 22,
+      "title": "Comment travailler les arpèges (méthode)",
+      "objective": "routine efficace en 10 min",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L18"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Comment travailler les arpèges d'accords en Jazz Manouche ?",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=KGeU6tGcfnE",
+          "language": "fr",
+          "startSec": null,
+          "why": "pourquoi 0:38, dire/visualiser 3:08, désordre 5:50, métronome 7:25, playback 8:52. Sec : « How to learn SCALES and ARPEGGIOS on guitar », Clément Reboul, https://www.youtube.com/watch?v=YdQGWW6ZBAo"
+        },
+        {
+          "role": "secours",
+          "title": "How to learn SCALES and ARPEGGIOS on guitar",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=YdQGWW6ZBAo",
+          "language": "en",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "routine Martin sur 2 accords",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "arpège nommé et visualisé avant jeu",
+      "commonErrors": [
+        "répéter sans écouter"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "boucle dire→voir→jouer→écouter",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "micro-objectif par séance (1 forme, 1 tonalité)"
+      ],
+      "mnemonic": "nommer, voir, jouer",
+      "miniTest": "jouer l'arpège les yeux fermés après visualisation",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Comment travailler les arpèges (méthode) », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "2 accords au choix, 100 bpm",
+        "tempo": 100,
+        "dureeMin": 3,
+        "consignes": [
+          "Dire-voir-jouer en rythme, comme un jeu"
+        ],
+        "notionsRevisees": [
+          "L18"
+        ],
+        "defiPlaisir": "Arpège les yeux fermés"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L20",
+      "module": 3,
+      "order": 23,
+      "title": "Arpège mineur 6, la forme magique",
+      "objective": "un schéma, trois usages (m6, 9 sur V, m7b5)",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L19"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Django-Style Minor 6 Arpeggio",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=7LU1tlVKqac",
+          "language": "en",
+          "startSec": null,
+          "why": "construction, départs sur 5/b3/6, application blues mineur. Sec : « The Arpeggio Survival Guide », Alex Farran, EN, https://www.youtube.com/watch?v=SYbNJo0Cl08 — m6 14:03, formes cordes 6/5 chapitrées"
+        },
+        {
+          "role": "secours",
+          "title": "The Arpeggio Survival Guide",
+          "channel": "Alex Farran",
+          "url": "https://www.youtube.com/watch?v=SYbNJo0Cl08",
+          "language": "en",
+          "startSec": null,
+          "why": "m6 14:03, formes cordes 6/5 chapitrées"
+        }
+      ],
+      "exercise": {
+        "description": "Am6 sur Am, Dm6 sur G7 (9), F#m7b5=Am6, 80→130 bpm",
+        "tempoStart": 80,
+        "tempoTarget": 130,
+        "minutes": 10
+      },
+      "validation": "expliquer les 3 usages",
+      "commonErrors": [
+        "ne voir qu'un accord"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "une forme, 3 étiquettes",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "coller 3 étiquettes mentales sur la même image de manche"
+      ],
+      "mnemonic": "une forme, trois métiers",
+      "miniTest": "sur E7, jouer l'arpège qui donne E9 sans réfléchir",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Arpège mineur 6, la forme magique », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Am puis G7, 110 bpm",
+        "tempo": 110,
+        "dureeMin": 3,
+        "consignes": [
+          "Même forme, 2 métiers, deviner lequel"
+        ],
+        "notionsRevisees": [
+          "L13",
+          "L18"
+        ],
+        "defiPlaisir": "3 usages en 1 minute"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L21",
+      "module": 3,
+      "order": 24,
+      "title": "Arpèges sur tout le manche (CAGED adapté)",
+      "objective": "relier les positions",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L20"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Gypsy Jazz Guitar Minor CAGED Arppeggios",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=NPSwOx6rbME",
+          "language": "fr",
+          "startSec": 91,
+          "why": "5 formes Dm chapitrées 01:31→34:02, patterns manouche. Sec : CAGED ii-V-i L13"
+        }
+      ],
+      "exercise": {
+        "description": "une forme par semaine, puis enchaîner 2 formes voisines, 70→110 bpm",
+        "tempoStart": 70,
+        "tempoTarget": 110,
+        "minutes": 10
+      },
+      "validation": "traverser le manche sans trou",
+      "commonErrors": [
+        "5 formes apprises d'un coup"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "carte du manche, 5 zones colorées qui se chevauchent",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "repère = tonique sur corde 6/5/4 selon la forme",
+        "relier par la note commune"
+      ],
+      "mnemonic": "les formes se donnent la main",
+      "miniTest": "partir de la case 3, finir case 12, même arpège, sans arrêt",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Arpèges sur tout le manche (CAGED adapté) », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Am6 tout le manche, 90 bpm",
+        "tempo": 90,
+        "dureeMin": 3,
+        "consignes": [
+          "« Voyage » case 3→12 sans arrêt"
+        ],
+        "notionsRevisees": [
+          "L18",
+          "L19",
+          "L20"
+        ],
+        "defiPlaisir": "Voyage aller-retour chronométré"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L22",
+      "module": 3,
+      "order": 25,
+      "title": "Arpèges majeur 6/9 et dominant",
+      "objective": "couleurs majeures et tension V",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L21"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Arpèges et Improvisation : Leçons Essentielles de Guitare Jazz Manouche",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=LU9sjIEScP0",
+          "language": "fr",
+          "startSec": null,
+          "why": "G69 3:17, diminué 3:39, II-V-I 7:47, D7 8:35, m7b5 10:56. Sec : « G7 Arpeggio All Over the Neck | The 5 CAGED Shapes », EN/ES, https://www.youtube.com/watch?v=Ns0ShBP4Ne8 — 5 formes 0:00→1:31, intervalles affichés"
+        },
+        {
+          "role": "secours",
+          "title": "G7 Arpeggio All Over the Neck | The 5 CAGED Shapes",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=Ns0ShBP4Ne8",
+          "language": "en",
+          "startSec": null,
+          "why": "5 formes 0:00→1:31, intervalles affichés"
+        }
+      ],
+      "exercise": {
+        "description": "C6/9 et G7 dans 2 positions, 80→130 bpm",
+        "tempoStart": 80,
+        "tempoTarget": 130,
+        "minutes": 10
+      },
+      "validation": "alterner majeur/dominant en rythme",
+      "commonErrors": [
+        "maj7 au lieu de 6/9"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "formes 6/9 vs 7 côte à côte",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "comparer visuellement : une note change, tout change"
+      ],
+      "mnemonic": "6 = sourire, 7 = tension",
+      "miniTest": "II-V-I en arpèges seuls, 3 tonalités",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Arpèges majeur 6/9 et dominant », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "II-V-I arpèges, 110 bpm",
+        "tempo": 110,
+        "dureeMin": 3,
+        "consignes": [
+          "Alterner sourire/tension"
+        ],
+        "notionsRevisees": [
+          "L12",
+          "L21"
+        ],
+        "defiPlaisir": "3 tonalités enchaînées"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L23",
+      "module": 3,
+      "order": 26,
+      "title": "Enchaîner les arpèges sur une grille",
+      "objective": "lignes qui suivent l'harmonie",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L22"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Django's Enclosures – From Arpeggios to Jazz",
+          "channel": "Yaakov Hoter",
+          "url": "https://www.youtube.com/watch?v=Opjtk8ZZEfc",
+          "language": "en",
+          "startSec": null,
+          "why": "séquence Cm6-Ab7-Dm7b5-G7, application Coquette. Sec : « Djangology Etude No.1 », Peter Kowal, EN, https://www.youtube.com/watch?v=OPNnUxJdTfE — A7 0:30, Cm6 1:55, connexion 3:20, backing 6:29"
+        },
+        {
+          "role": "secours",
+          "title": "Djangology Etude No.1",
+          "channel": "Peter Kowal",
+          "url": "https://www.youtube.com/watch?v=OPNnUxJdTfE",
+          "language": "en",
+          "startSec": null,
+          "why": "A7 0:30, Cm6 1:55, connexion 3:20, backing 6:29"
+        }
+      ],
+      "exercise": {
+        "description": "arpèges reliés par note la plus proche, 80→140 bpm",
+        "tempoStart": 80,
+        "tempoTarget": 140,
+        "minutes": 10
+      },
+      "validation": "aucune rupture aux changements",
+      "commonErrors": [
+        "repartir de la tonique à chaque accord"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "fil rouge reliant les formes",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "viser la note d'arrivée avant le changement"
+      ],
+      "mnemonic": "le plus court chemin",
+      "miniTest": "chorus d'arpèges en noires, puis croches",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Enchaîner les arpèges sur une grille », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Coquette A, 130 bpm",
+        "tempo": 130,
+        "dureeMin": 3,
+        "consignes": [
+          "Relier par la note la plus proche"
+        ],
+        "notionsRevisees": [
+          "L17",
+          "L22"
+        ],
+        "defiPlaisir": "Chorus en noires seulement"
+      },
+      "notes": ""
+    },
+    {
+      "id": "R3",
+      "module": 3,
+      "order": 27,
+      "title": "Révision du module 3 — Arpèges",
+      "objective": "Tout revoir du chapitre en circuit, vérifier les validations et jouer en réutilisant toutes les notions du module.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L18",
+        "L19",
+        "L20",
+        "L21",
+        "L22",
+        "L23"
+      ],
+      "videos": [
+        {
+          "role": "secours",
+          "title": "Use This Simple Arpeggio Exercise To Improve Your Gypsy Jazz Solos",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=Y1cFXbQKz4c",
+          "language": "en",
+          "startSec": null,
+          "why": "accords/arpèges Am-Dm-E7 0:45, exercice 2:30, backing 6:45, espace/swing 8:48 À reparcourir pour la révision du module 3 (L18)."
+        },
+        {
+          "role": "secours",
+          "title": "Comment travailler les arpèges d'accords en Jazz Manouche ?",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=KGeU6tGcfnE",
+          "language": "fr",
+          "startSec": null,
+          "why": "pourquoi 0:38, dire/visualiser 3:08, désordre 5:50, métronome 7:25, playback 8:52. Sec : « How to learn SCALES and ARPEGGIOS on guitar », Clément Reboul, https://www.youtube.com/watch?v=YdQGWW6ZBAo À reparcourir pour la révision du module 3 (L19)."
+        },
+        {
+          "role": "secours",
+          "title": "Django-Style Minor 6 Arpeggio",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=7LU1tlVKqac",
+          "language": "en",
+          "startSec": null,
+          "why": "construction, départs sur 5/b3/6, application blues mineur. Sec : « The Arpeggio Survival Guide », Alex Farran, EN, https://www.youtube.com/watch?v=SYbNJo0Cl08 — m6 14:03, formes cordes 6/5 chapitrées À reparcourir pour la révision du module 3 (L20)."
+        }
+      ],
+      "exercise": {
+        "description": "Circuit de révision : L18 Arpèges de base sur Minor Swing — chorus d'arpèges seul, en rythme ; L19 Comment travailler les arpèges (méthode) — arpège nommé et visualisé avant jeu ; L20 Arpège mineur 6, la forme magique — expliquer les 3 usages ; L21 Arpèges sur tout le manche (CAGED adapté) — traverser le manche sans trou ; L22 Arpèges majeur 6/9 et dominant — alterner majeur/dominant en rythme ; L23 Enchaîner les arpèges sur une grille — aucune rupture aux changements",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 30
+      },
+      "validation": "Checklist du module validée : Arpèges de base sur Minor Swing ; Comment travailler les arpèges (méthode) ; Arpège mineur 6, la forme magique ; Arpèges sur tout le manche (CAGED adapté) ; Arpèges majeur 6/9 et dominant ; Enchaîner les arpèges sur une grille. Passer au module suivant seulement si chaque validation est tenue proprement ; sinon retravailler la leçon correspondante.",
+      "commonErrors": [
+        "Passer au module suivant avec une validation non tenue",
+        "Réviser en relisant seulement, sans jouer ni s'enregistrer"
+      ],
+      "visualSchema": {
+        "type": "positionMap",
+        "title": "le « CAGED manouche » : formes d'arpèges reliées, diagonales 2 notes/corde (héritage 2 doigts de Django), forme magique m6=m7b5 d'une tierce plus bas = 9 sur dominante. Systèmes de référence : van Hemert « 5 formes fondamentales + loops », Yaakov « 4 familles, vertical/horizontal », Franki CAGED mineur",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "Revoir les schémas du module avant de jouer",
+        "S'enregistrer sur le circuit complet et noter un seul défaut à corriger",
+        "Finir par le moment jeu de synthèse, sans note"
+      ],
+      "mnemonic": "Revoir, rejouer, repartir",
+      "miniTest": "Auto-test global du module : tempos, formes, harmonie et oreille, sans regarder les solutions avant l'essai.",
+      "earFirst": "Écouter et chanter les phrases clés du module, les rejouer à l'oreille, puis vérifier sur les schémas.",
+      "funMoment": {
+        "grille": "Grille ou boucle de synthèse du module",
+        "tempo": null,
+        "dureeMin": 5,
+        "consignes": [
+          "Improviser en réutilisant toutes les notions du chapitre et des précédents",
+          "Alterner pompe et solo si le module s'y prête"
+        ],
+        "notionsRevisees": [
+          "L18",
+          "L19",
+          "L20",
+          "L21",
+          "L22",
+          "L23"
+        ],
+        "defiPlaisir": "Enregistrer sa version de synthèse du chapitre"
+      },
+      "notes": "Leçon de révision construite à partir du contenu du module ; vidéos réutilisées depuis les leçons du module, aucune URL nouvelle."
+    },
+    {
+      "id": "L24",
+      "module": 4,
+      "order": 28,
+      "title": "Quelles gammes, quand",
+      "objective": "trier l'utile",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L23"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Les gammes du jazz manouche",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=yy7bMfkaDvI",
+          "language": "fr",
+          "startSec": null,
+          "why": "Django joue des gammes 2:21, arpèges 3:50, 3 gammes courantes 5:51, travail 7:16"
+        }
+      ],
+      "exercise": {
+        "description": "classer ses gammes connues : majeure, mineures, diminuée",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "dire quelle gamme sur quel accord",
+      "commonErrors": [
+        "modes partout"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "tableau accord→gamme",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "partir de ce qu'on connaît (blues/pop) et ajouter 1 note"
+      ],
+      "mnemonic": "arpège d'abord, gamme ensuite",
+      "miniTest": "improviser 1 chorus avec 1 seule gamme choisie",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Quelles gammes, quand », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Minor Swing, 140 bpm",
+        "tempo": 140,
+        "dureeMin": 3,
+        "consignes": [
+          "1 seule gamme imposée par chorus"
+        ],
+        "notionsRevisees": [
+          "L18"
+        ],
+        "defiPlaisir": "Chorus « interdit de gamme » : arpèges seuls"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L25",
+      "module": 4,
+      "order": 29,
+      "title": "Majeure diagonale type Django",
+      "objective": "sortir des boîtes CAGED rock",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L24"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "EASIEST major scale system for JAZZ GUITAR!",
+          "channel": "Christiaan van Hemert",
+          "url": "https://www.youtube.com/watch?v=n5jJY1P_oUI",
+          "language": "en",
+          "startSec": null,
+          "why": "gamme 3 notes/corde de Django 3:09, système 5:36, application Coquette/Cherokee 12:34"
+        }
+      ],
+      "exercise": {
+        "description": "majeure en diagonale 2-3 notes/corde, 80→140 bpm",
+        "tempoStart": 80,
+        "tempoTarget": 140,
+        "minutes": 10
+      },
+      "validation": "traverser 2 octaves en montant le manche",
+      "commonErrors": [
+        "rester en position"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "diagonale ascendante",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "visualiser la tonique comme phare tous les 12 frettes"
+      ],
+      "mnemonic": "monter l'escalier en biais",
+      "miniTest": "même gamme départ case 3 puis case 8",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Majeure diagonale type Django », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Anatole Sol, 130 bpm",
+        "tempo": 130,
+        "dureeMin": 3,
+        "consignes": [
+          "Monter la diagonale en improvisant"
+        ],
+        "notionsRevisees": [
+          "L14",
+          "L22"
+        ],
+        "defiPlaisir": "Diagonale départ case 8"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L26",
+      "module": 4,
+      "order": 30,
+      "title": "Mineure harmonique et mélodique",
+      "objective": "tension V→i mineur",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L25"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Harmonic Minor scale - Gypsy Jazz Manouche - Dark Eyes",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=UE6BlWkAQi0",
+          "language": "fr",
+          "startSec": null,
+          "why": "composition 01:02, forme E 03:22, groupes de 3/4 05:10/06:31, forme A 09:45, harmonisation 11:47, Dark Eyes 21:20"
+        }
+      ],
+      "exercise": {
+        "description": "A mineure harmonique sur E7, résolution Am6, 80→140 bpm",
+        "tempoStart": 80,
+        "tempoTarget": 140,
+        "minutes": 10
+      },
+      "validation": "sensible→tonique entendue",
+      "commonErrors": [
+        "harmonique sur tout le chorus"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "2 formes (E et A) reliées",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "chanter l'intervalle F-G# caractéristique"
+      ],
+      "mnemonic": "la sensible appelle la maison",
+      "miniTest": "phrase harmonique finissant sur la sixte de Am6",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Mineure harmonique et mélodique », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "E7-Am6 boucle, 110 bpm",
+        "tempo": 110,
+        "dureeMin": 3,
+        "consignes": [
+          "Phrase « Dark Eyes » inventée"
+        ],
+        "notionsRevisees": [
+          "L13",
+          "L20"
+        ],
+        "defiPlaisir": "Finir sur la sixte 4 fois de suite"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L27",
+      "module": 4,
+      "order": 31,
+      "title": "Diminuée et arpège diminué sur dominante",
+      "objective": "le son « escalier » de Django",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L26"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Learn Gypsy Jazz Manouche Guitar Tutorial | Ian Cruickshank",
+          "channel": "Ian Cruickshank",
+          "url": "https://www.youtube.com/watch?v=Lf4jD-78oPg",
+          "language": "en",
+          "startSec": 2242,
+          "why": "médiator/cordes 05:07, MD 06:50, MG 08:34 Référence du rapport : vidéo de L2 réutilisée pour cette leçon."
+        }
+      ],
+      "exercise": {
+        "description": "dim un demi-ton au-dessus de la dominante, répété tous les 3 frettes, 70→130 bpm",
+        "tempoStart": 70,
+        "tempoTarget": 130,
+        "minutes": 10
+      },
+      "validation": "résolution propre sur I",
+      "commonErrors": [
+        "dim sans résolution"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "forme symétrique, flèches +3 frettes",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "une seule forme à mémoriser, 4 noms"
+      ],
+      "mnemonic": "+3 frettes, même accord",
+      "miniTest": "dim sur E7 dans 3 positions",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Diminuée et arpège diminué sur dominante », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "E7-Am, 100 bpm",
+        "tempo": 100,
+        "dureeMin": 3,
+        "consignes": [
+          "Escalier dim + résolution théâtrale"
+        ],
+        "notionsRevisees": [
+          "L16"
+        ],
+        "defiPlaisir": "Dim aux 3 positions sans pause"
+      },
+      "notes": "La vidéo Franki « Diminished Arpeggio » existe sur sa chaîne mais son URL individuelle n'a pas été vérifiée : ne pas l'inventer. Ex : dim un demi-ton au-dessus de la dominante, répété tous les 3 frettes, 70→130 bpm. Val : résolution propre sur I. Err : dim sans résolution. Sch : forme symétrique, flèches +3 frettes. Ast : une seule forme à mémoriser, 4 noms. Mné : « +3 frettes, même accord ». Test : dim sur E7 dans 3 positions URL individuelle de la vidéo Franki « Diminished Arpeggio » non vérifiée dans le rapport : non incluse."
+    },
+    {
+      "id": "L28",
+      "module": 4,
+      "order": 32,
+      "title": "Chromatismes et encadrements (enclosures)",
+      "objective": "approcher les notes cibles comme Django",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L27"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Django Enclosures Made Simple",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=6Jiw0pbrzCg",
+          "language": "en",
+          "startSec": null,
+          "why": "pattern de base, majeur/mineur/dominant, Swing 42 et Minor Swing. Sec : « How To Break Out Of The Blues Into Gypsy Jazz Using Chromatics », Robin Nolan, EN, https://www.youtube.com/watch?app=desktop&v=wgU6JpAaQio — remplir la pentatonique e"
+        },
+        {
+          "role": "secours",
+          "title": "How To Break Out Of The Blues Into Gypsy Jazz Using Chromatics",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?app=desktop&v=wgU6JpAaQio",
+          "language": "en",
+          "startSec": null,
+          "why": "remplir la pentatonique en chromatismes, idéal profil blues"
+        }
+      ],
+      "exercise": {
+        "description": "encadrer tierce et sixte sur Minor Swing, 80→140 bpm",
+        "tempoStart": 80,
+        "tempoTarget": 140,
+        "minutes": 10
+      },
+      "validation": "cibles sur les temps",
+      "commonErrors": [
+        "chromatismes qui noient la cible"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "cible cerclée, voisines haut/bas",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "travailler 1 cible par chorus"
+      ],
+      "mnemonic": "entourer pour mieux viser",
+      "miniTest": "8 encadrements de suite sans perdre le 1",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Chromatismes et encadrements (enclosures) », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Minor Swing, 140 bpm",
+        "tempo": 140,
+        "dureeMin": 3,
+        "consignes": [
+          "Encadrer une cible par chorus"
+        ],
+        "notionsRevisees": [
+          "L18",
+          "L24"
+        ],
+        "defiPlaisir": "8 encadrements sans perdre le 1"
+      },
+      "notes": ""
+    },
+    {
+      "id": "R4",
+      "module": 4,
+      "order": 33,
+      "title": "Révision du module 4 — Gammes, chromatismes, encadrements",
+      "objective": "Tout revoir du chapitre en circuit, vérifier les validations et jouer en réutilisant toutes les notions du module.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L24",
+        "L25",
+        "L26",
+        "L27",
+        "L28"
+      ],
+      "videos": [
+        {
+          "role": "secours",
+          "title": "Les gammes du jazz manouche",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=yy7bMfkaDvI",
+          "language": "fr",
+          "startSec": null,
+          "why": "Django joue des gammes 2:21, arpèges 3:50, 3 gammes courantes 5:51, travail 7:16 À reparcourir pour la révision du module 4 (L24)."
+        },
+        {
+          "role": "secours",
+          "title": "EASIEST major scale system for JAZZ GUITAR!",
+          "channel": "Christiaan van Hemert",
+          "url": "https://www.youtube.com/watch?v=n5jJY1P_oUI",
+          "language": "en",
+          "startSec": null,
+          "why": "gamme 3 notes/corde de Django 3:09, système 5:36, application Coquette/Cherokee 12:34 À reparcourir pour la révision du module 4 (L25)."
+        },
+        {
+          "role": "secours",
+          "title": "Harmonic Minor scale - Gypsy Jazz Manouche - Dark Eyes",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=UE6BlWkAQi0",
+          "language": "fr",
+          "startSec": null,
+          "why": "composition 01:02, forme E 03:22, groupes de 3/4 05:10/06:31, forme A 09:45, harmonisation 11:47, Dark Eyes 21:20 À reparcourir pour la révision du module 4 (L26)."
+        }
+      ],
+      "exercise": {
+        "description": "Circuit de révision : L24 Quelles gammes, quand — dire quelle gamme sur quel accord ; L25 Majeure diagonale type Django — traverser 2 octaves en montant le manche ; L26 Mineure harmonique et mélodique — sensible→tonique entendue ; L27 Diminuée et arpège diminué sur dominante — résolution propre sur I ; L28 Chromatismes et encadrements (enclosures) — cibles sur les temps",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 30
+      },
+      "validation": "Checklist du module validée : Quelles gammes, quand ; Majeure diagonale type Django ; Mineure harmonique et mélodique ; Diminuée et arpège diminué sur dominante ; Chromatismes et encadrements (enclosures). Passer au module suivant seulement si chaque validation est tenue proprement ; sinon retravailler la leçon correspondante.",
+      "commonErrors": [
+        "Passer au module suivant avec une validation non tenue",
+        "Réviser en relisant seulement, sans jouer ni s'enregistrer"
+      ],
+      "visualSchema": {
+        "type": "positionMap",
+        "title": "gammes en diagonales 2 notes/corde plutôt que boîtes ; mineure harmonique = arpège m6 + sensible ; encadrement = cible entourée haut/bas",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "Revoir les schémas du module avant de jouer",
+        "S'enregistrer sur le circuit complet et noter un seul défaut à corriger",
+        "Finir par le moment jeu de synthèse, sans note"
+      ],
+      "mnemonic": "Revoir, rejouer, repartir",
+      "miniTest": "Auto-test global du module : tempos, formes, harmonie et oreille, sans regarder les solutions avant l'essai.",
+      "earFirst": "Écouter et chanter les phrases clés du module, les rejouer à l'oreille, puis vérifier sur les schémas.",
+      "funMoment": {
+        "grille": "Grille ou boucle de synthèse du module",
+        "tempo": null,
+        "dureeMin": 5,
+        "consignes": [
+          "Improviser en réutilisant toutes les notions du chapitre et des précédents",
+          "Alterner pompe et solo si le module s'y prête"
+        ],
+        "notionsRevisees": [
+          "L24",
+          "L25",
+          "L26",
+          "L27",
+          "L28"
+        ],
+        "defiPlaisir": "Enregistrer sa version de synthèse du chapitre"
+      },
+      "notes": "Leçon de révision construite à partir du contenu du module ; vidéos réutilisées depuis les leçons du module, aucune URL nouvelle."
+    },
+    {
+      "id": "L29",
+      "module": 5,
+      "order": 34,
+      "title": "Premier chorus de Django (Minor Swing) note à note",
+      "objective": "absorber le langage par imitation",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L28"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Minor Swing - Django Reinhardt Solo GYPSY JAZZ",
+          "channel": "Yaakov Hoter",
+          "url": "https://www.youtube.com/watch?v=gGQWGOCa0UA",
+          "language": "en",
+          "startSec": null,
+          "why": "glissando, tremolo, octaves, chromatique, triades, m6, dim7, encadrements, 1er chorus gratuit. Sec : « Minor Swing Django Reinhardt - Solo et tablature », Clément Reboul, FR, https://www.youtube.com/watch?v=PTOfRzt_rrk"
+        },
+        {
+          "role": "secours",
+          "title": "Minor Swing Django Reinhardt - Solo et tablature",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=PTOfRzt_rrk",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "4 mesures/semaine, lent puis playback",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "1 chorus mémorisé",
+      "commonErrors": [
+        "tout le solo d'un coup"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "solo découpé en 4 blocs colorés",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "chanter chaque phrase avant de la jouer",
+        "boucle 2 mesures"
+      ],
+      "mnemonic": "imiter, puis déformer",
+      "miniTest": "rejouer le chorus sans tab, au tempo -20",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Premier chorus de Django (Minor Swing) note à note », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Minor Swing playback ralenti",
+        "tempo": null,
+        "dureeMin": 3,
+        "consignes": [
+          "Rejouer 4 mesures puis improviser 4"
+        ],
+        "notionsRevisees": [
+          "L18",
+          "L28"
+        ],
+        "defiPlaisir": "Chorus moitié Django, moitié soi"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L30",
+      "module": 5,
+      "order": 35,
+      "title": "Lick en octaves et placement rythmique",
+      "objective": "swing avec peu de notes",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L29"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "This Django Lick Can Transform All Your Solos",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=lxrmFzv-4Vc",
+          "language": "fr",
+          "startSec": 14,
+          "why": "démo 00:14, octaves 00:23, placement 01:13, autres accords 02:04"
+        }
+      ],
+      "exercise": {
+        "description": "lick sur 4 accords, 90→160 bpm",
+        "tempoStart": 90,
+        "tempoTarget": 160,
+        "minutes": 10
+      },
+      "validation": "placement swing audible",
+      "commonErrors": [
+        "octaves binaires"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "motif rythmique sur grille",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "taper le rythme avant les notes"
+      ],
+      "mnemonic": "peu de notes, beaucoup de swing",
+      "miniTest": "lick placé sur temps 1, 2, 3, 4 tour à tour",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Lick en octaves et placement rythmique », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "4 accords en boucle, 120 bpm",
+        "tempo": 120,
+        "dureeMin": 3,
+        "consignes": [
+          "Lick placé sur 1, 2, 3, 4"
+        ],
+        "notionsRevisees": [
+          "L23"
+        ],
+        "defiPlaisir": "Lick en réponse à sa propre pompe"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L31",
+      "module": 5,
+      "order": 36,
+      "title": "Bends, vibrato, glissés",
+      "objective": "expressivité manouche",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L30"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Hot Tips for playing Gypsy Jazz Guitar",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=qG7hvNbaScY",
+          "language": "en",
+          "startSec": null,
+          "why": "vibrato/bends, pompe, licks Minor Swing, Swing 42 à l'octave, II-V-I mineur. Sec : playlist Martin n°13 « Comment faire les bends en Jazz Manouche ? » (URL individuelle non vérifiée)"
+        }
+      ],
+      "exercise": {
+        "description": "note tenue vibrato large, bend d'un demi-ton, 60 bpm",
+        "tempoStart": 60,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "vibrato régulier, juste",
+      "commonErrors": [
+        "vibrato rock rapide et serré"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "courbe de vibrato large/lente",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "s'enregistrer en note tenue 10 s",
+        "travailler sans médiator pour sentir la corde"
+      ],
+      "mnemonic": "vibrer comme une voix",
+      "miniTest": "3 notes vibrées identiques à l'enregistrement",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Bends, vibrato, glissés », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Note tenue sur Am6, 70 bpm",
+        "tempo": 70,
+        "dureeMin": 3,
+        "consignes": [
+          "« Chanter » à la guitare, vibrato large"
+        ],
+        "notionsRevisees": [
+          "L2"
+        ],
+        "defiPlaisir": "3 notes vibrées identiques"
+      },
+      "notes": "URL individuelle de la vidéo playlist Martin sur les bends non vérifiée : non incluse."
+    },
+    {
+      "id": "L32",
+      "module": 5,
+      "order": 37,
+      "title": "Tremolo, triolets balayés, motifs rythmiques",
+      "objective": "effets signature",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L31"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Minor Swing - Django Reinhardt Solo GYPSY JAZZ",
+          "channel": "Yaakov Hoter",
+          "url": "https://www.youtube.com/watch?v=gGQWGOCa0UA",
+          "language": "en",
+          "startSec": null,
+          "why": "glissando, tremolo, octaves, chromatique, triades, m6, dim7, encadrements, 1er chorus gratuit. Sec : « Minor Swing Django Reinhardt - Solo et tablature », Clément Reboul, FR, https://www.youtube.com/watch?v=PTOfRzt_rrk Référence du rapport : vidéo de L29 réutilisée pour cette leçon."
+        },
+        {
+          "role": "secours",
+          "title": "How Can I Sound More Gypsy Jazz?",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=kR_QBPN9DWo",
+          "language": "en",
+          "startSec": null,
+          "why": "vibrato, coups bas, triolet diminué up-down-down-down vers 18:35"
+        }
+      ],
+      "exercise": {
+        "description": "triolet balayé sur arpège dim, 70→140 bpm",
+        "tempoStart": 70,
+        "tempoTarget": 140,
+        "minutes": 10
+      },
+      "validation": "triolet régulier",
+      "commonErrors": [
+        "forcer le poignet"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "motif ↑↓↓↓ répété",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "lenteur extrême + détente, 2 min/jour max au début"
+      ],
+      "mnemonic": "le triolet roule",
+      "miniTest": "8 triolets sans accélérer",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Tremolo, triolets balayés, motifs rythmiques », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Arpège dim, 90 bpm",
+        "tempo": 90,
+        "dureeMin": 3,
+        "consignes": [
+          "Triolets qui « roulent », détente"
+        ],
+        "notionsRevisees": [
+          "L27"
+        ],
+        "defiPlaisir": "8 triolets réguliers"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L33",
+      "module": 5,
+      "order": 38,
+      "title": "Plans déplaçables type Franki (All of Me, Coquette)",
+      "objective": "constituer un répertoire de licks étiquetés",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L32"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "All Of Me Django Reinhardt D7 Lick",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=Nr2cGkAqi4A",
+          "language": "fr",
+          "startSec": 115,
+          "why": "ultra-lent 01:55, 120/140/160 bpm 03:16/04:19/04:47, réutilisation 06:05. Sec : « Coquette Django Reinhardt - Gypsy Jazz Lick », Franki Flb, https://www.youtube.com/watch?v=CsFX0vcZTZI — lent 01:20, transposition 02:39, fin de morceau 08:01"
+        },
+        {
+          "role": "secours",
+          "title": "Coquette Django Reinhardt - Gypsy Jazz Lick",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=CsFX0vcZTZI",
+          "language": "fr",
+          "startSec": null,
+          "why": "lent 01:20, transposition 02:39, fin de morceau 08:01"
+        }
+      ],
+      "exercise": {
+        "description": "1 plan/semaine, 3 tonalités",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "plan replacé dans un chorus",
+      "commonErrors": [
+        "collectionner sans réutiliser"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "fiche-plan : forme + accord + tonalités",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "nommer chaque plan (« plan D7 All of Me ») pour le retrouver"
+      ],
+      "mnemonic": "un plan = une étiquette",
+      "miniTest": "sortir le plan sur un backing inconnu",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Plans déplaçables type Franki (All of Me, Coquette) », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Backing All of Me/Coquette",
+        "tempo": null,
+        "dureeMin": 3,
+        "consignes": [
+          "Placer le plan, puis l'oublier et improviser"
+        ],
+        "notionsRevisees": [
+          "L23",
+          "L28"
+        ],
+        "defiPlaisir": "Plan dans une tonalité surprise"
+      },
+      "notes": ""
+    },
+    {
+      "id": "R5",
+      "module": 5,
+      "order": 39,
+      "title": "Révision du module 5 — Langage et phrasé",
+      "objective": "Tout revoir du chapitre en circuit, vérifier les validations et jouer en réutilisant toutes les notions du module.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L29",
+        "L30",
+        "L31",
+        "L32",
+        "L33"
+      ],
+      "videos": [
+        {
+          "role": "secours",
+          "title": "Minor Swing - Django Reinhardt Solo GYPSY JAZZ",
+          "channel": "Yaakov Hoter",
+          "url": "https://www.youtube.com/watch?v=gGQWGOCa0UA",
+          "language": "en",
+          "startSec": null,
+          "why": "glissando, tremolo, octaves, chromatique, triades, m6, dim7, encadrements, 1er chorus gratuit. Sec : « Minor Swing Django Reinhardt - Solo et tablature », Clément Reboul, FR, https://www.youtube.com/watch?v=PTOfRzt_rrk À reparcourir pour la révision du module 5 (L29)."
+        },
+        {
+          "role": "secours",
+          "title": "This Django Lick Can Transform All Your Solos",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=lxrmFzv-4Vc",
+          "language": "fr",
+          "startSec": 14,
+          "why": "démo 00:14, octaves 00:23, placement 01:13, autres accords 02:04 À reparcourir pour la révision du module 5 (L30)."
+        },
+        {
+          "role": "secours",
+          "title": "Hot Tips for playing Gypsy Jazz Guitar",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=qG7hvNbaScY",
+          "language": "en",
+          "startSec": null,
+          "why": "vibrato/bends, pompe, licks Minor Swing, Swing 42 à l'octave, II-V-I mineur. Sec : playlist Martin n°13 « Comment faire les bends en Jazz Manouche ? » (URL individuelle non vérifiée) À reparcourir pour la révision du module 5 (L31)."
+        }
+      ],
+      "exercise": {
+        "description": "Circuit de révision : L29 Premier chorus de Django (Minor Swing) note à note — 1 chorus mémorisé ; L30 Lick en octaves et placement rythmique — placement swing audible ; L31 Bends, vibrato, glissés — vibrato régulier, juste ; L32 Tremolo, triolets balayés, motifs rythmiques — triolet régulier ; L33 Plans déplaçables type Franki (All of Me, Coquette) — plan replacé dans un chorus",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 30
+      },
+      "validation": "Checklist du module validée : Premier chorus de Django (Minor Swing) note à note ; Lick en octaves et placement rythmique ; Bends, vibrato, glissés ; Tremolo, triolets balayés, motifs rythmiques ; Plans déplaçables type Franki (All of Me, Coquette). Passer au module suivant seulement si chaque validation est tenue proprement ; sinon retravailler la leçon correspondante.",
+      "commonErrors": [
+        "Passer au module suivant avec une validation non tenue",
+        "Réviser en relisant seulement, sans jouer ni s'enregistrer"
+      ],
+      "visualSchema": {
+        "type": "positionMap",
+        "title": "licks = formes déplaçables étiquetées par accord ; motifs rythmiques en grille de croches swing ; ornements (bends, vibrato, glissés, octaves, tremolo, triolets balayés)",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "Revoir les schémas du module avant de jouer",
+        "S'enregistrer sur le circuit complet et noter un seul défaut à corriger",
+        "Finir par le moment jeu de synthèse, sans note"
+      ],
+      "mnemonic": "Revoir, rejouer, repartir",
+      "miniTest": "Auto-test global du module : tempos, formes, harmonie et oreille, sans regarder les solutions avant l'essai.",
+      "earFirst": "Écouter et chanter les phrases clés du module, les rejouer à l'oreille, puis vérifier sur les schémas.",
+      "funMoment": {
+        "grille": "Grille ou boucle de synthèse du module",
+        "tempo": null,
+        "dureeMin": 5,
+        "consignes": [
+          "Improviser en réutilisant toutes les notions du chapitre et des précédents",
+          "Alterner pompe et solo si le module s'y prête"
+        ],
+        "notionsRevisees": [
+          "L29",
+          "L30",
+          "L31",
+          "L32",
+          "L33"
+        ],
+        "defiPlaisir": "Enregistrer sa version de synthèse du chapitre"
+      },
+      "notes": "Leçon de révision construite à partir du contenu du module ; vidéos réutilisées depuis les leçons du module, aucune URL nouvelle."
+    },
+    {
+      "id": "L34",
+      "module": 6,
+      "order": 40,
+      "title": "Minor Swing",
+      "objective": "Apprendre Minor Swing : thème, grille, pompe et premier chorus.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L33"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Tuto Django Minor Swing Theme",
+          "channel": "Martin Gioani via Eric Legaud",
+          "url": "https://www.youtube.com/watch?v=pcFdnEcGIKc",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "thème+pompe+1 chorus arpèges, 120→170 bpm",
+        "tempoStart": 120,
+        "tempoTarget": 170,
+        "minutes": 10
+      },
+      "validation": "morceau complet sans arrêt",
+      "commonErrors": [
+        "grille enrichie trop tôt"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "Am6-Dm6-E7, 16 mesures",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "apprendre intro et thème séparément"
+      ],
+      "mnemonic": "3 accords, 1000 idées",
+      "miniTest": "jouer thème, pompe, solo enchaînés",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Minor Swing », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Morceau complet, 150 bpm",
+        "tempo": 150,
+        "dureeMin": 3,
+        "consignes": [
+          "Thème-pompe-solo, comme en jam"
+        ],
+        "notionsRevisees": [
+          "L5",
+          "L18",
+          "L29"
+        ],
+        "defiPlaisir": "Enregistrer sa « première version »"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L35",
+      "module": 6,
+      "order": 41,
+      "title": "Douce Ambiance",
+      "objective": "Apprendre Douce Ambiance : thème, grille, pompe et premier chorus.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L34"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "'Douce Ambiance' Intro Chords",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=8eZaLmHTYcY",
+          "language": "en",
+          "startSec": null,
+          "why": "intro D7-Ebmaj7-E7-F6-Bbmaj7-Ebmaj7-Am11-Ab7b5, note commune D. Sec : « Douce Ambiance // feat. RICHARD SMITH », Joscho Stephan, interprétation, thème 00:10, https://www.youtube.com/watch?v=NDPUHWzlElw ; solo tab Gonzalo Bergara https://www"
+        },
+        {
+          "role": "secours",
+          "title": "Douce Ambiance // feat. RICHARD SMITH",
+          "channel": "Joscho Stephan",
+          "url": "https://www.youtube.com/watch?v=NDPUHWzlElw",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "secours",
+          "title": "Douce Ambiance // feat. RICHARD SMITH",
+          "channel": "Gonzalo Bergara",
+          "url": "https://www.youtube.com/watch?v=BJF2mqfS1R8",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "intro lente, pompe medium 110→150 bpm, thème à l'oreille par phrases",
+        "tempoStart": 110,
+        "tempoTarget": 150,
+        "minutes": 10
+      },
+      "validation": "intro+grille tenues",
+      "commonErrors": [
+        "confondre intro et grille"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "note-pédale D, accords qui glissent dessous",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "visualiser la note commune comme rail"
+      ],
+      "mnemonic": "D reste, tout bouge",
+      "miniTest": "intro de mémoire",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Douce Ambiance », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Intro + grille, 120 bpm",
+        "tempo": 120,
+        "dureeMin": 3,
+        "consignes": [
+          "Note-pédale D, accords qui glissent"
+        ],
+        "notionsRevisees": [
+          "L7",
+          "L12"
+        ],
+        "defiPlaisir": "Intro de mémoire, yeux fermés"
+      },
+      "notes": "Pas de leçon FR thème/grille trouvée. Vid : « 'Douce Ambiance' Intro Chords », Robin Nolan, EN, https://www.youtube.com/watch?v=8eZaLmHTYcY — intro D7-Ebmaj7-E7-F6-Bbmaj7-Ebmaj7-Am11-Ab7b5, note commune D. Sec : « Douce Ambiance // feat. RICHARD SMITH », Joscho Stephan, interprétation, thème 00:10, https://www.youtube.com/watch?v=NDPUHWzlElw ; solo tab Gonzalo Bergara https://www.youtube.com/watch?v=BJF2mqfS1R8. Ex : intro lente, pompe medium 110→150 bpm, thème à l'oreille par phrases. Val : intro+grille tenues. Err : confondre intro et grille. Sch : note-pédale D, accords qui glissent dessous. Ast : visualiser la note commune comme rail. Mné : « D reste, tout bouge ». Test : intro de mémoire Lacune connue : pas de leçon FR thème/grille de Douce Ambiance trouvée ; relevé à l'oreille guidé proposé."
+    },
+    {
+      "id": "L36",
+      "module": 6,
+      "order": 42,
+      "title": "Nuages",
+      "objective": "Apprendre Nuages : thème, grille, pompe et premier chorus.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L35"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Nuages (django) Guitar tutorial with tablatures",
+          "channel": "Daniel Beja/Guitar Session",
+          "url": "https://www.youtube.com/watch?v=jtddxT8insI",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "backing",
+          "title": "Playback Nuages",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=xZcqqnSL9tg",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "secours",
+          "title": "Nuages — solo guitare seule (Robin Nolan)",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=1npEs6Y-j6o",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "secours",
+          "title": "Nuages — version Yann Viet",
+          "channel": "Yann Viet",
+          "url": "https://www.youtube.com/watch?v=VXrffaAUznM",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "thème ballade, pompe douce, 70→100 bpm",
+        "tempoStart": 70,
+        "tempoTarget": 100,
+        "minutes": 10
+      },
+      "validation": "thème chantable en jouant",
+      "commonErrors": [
+        "pompe trop percussive en ballade"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "grille en Sol (version courante), blocs A/B",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "chanter le thème avant chaque séance"
+      ],
+      "mnemonic": "Nuages = respirer",
+      "miniTest": "thème sans tab, avec nuances",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Nuages », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Ballade, 80 bpm",
+        "tempo": 80,
+        "dureeMin": 3,
+        "consignes": [
+          "Thème chanté puis joué, nuances"
+        ],
+        "notionsRevisees": [
+          "L22",
+          "L25"
+        ],
+        "defiPlaisir": "Thème sans tab, avec respirations"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L37",
+      "module": 6,
+      "order": 43,
+      "title": "I'll See You in My Dreams",
+      "objective": "Apprendre I'll See You in My Dreams : thème, grille, pompe et premier chorus.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L36"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "I'll see you in my dreams - Backing Track Chords - 120bpm",
+          "channel": "Daniel Beja",
+          "url": "https://www.youtube.com/watch?v=x26VEYsxzbg",
+          "language": "fr",
+          "startSec": null,
+          "why": "playlist associée : intro, accords, thème, arpèges, solo Django expliqué. Backing rapide : Martin 170 bpm https://www.youtube.com/watch?v=EmgK9l26c70. Sec : transcription Phil Melville https://www.youtube.com/watch?v=Plq9yxoxY5A"
+        },
+        {
+          "role": "backing",
+          "title": "I'll see you in my dreams - Backing Track Chords - 120bpm",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=EmgK9l26c70",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "secours",
+          "title": "Transcription Phil Melville",
+          "channel": "Phil Melville",
+          "url": "https://www.youtube.com/watch?v=Plq9yxoxY5A",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "thème+arpèges par accord, 100→170 bpm",
+        "tempoStart": 100,
+        "tempoTarget": 170,
+        "minutes": 10
+      },
+      "validation": "chorus complet",
+      "commonErrors": [
+        "intro bâclée"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "anatole en Sol",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "travailler l'intro comme un mini-thème"
+      ],
+      "mnemonic": "l'intro est une promesse",
+      "miniTest": "intro+thème+1 chorus enchaînés",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « I'll See You in My Dreams », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Anatole Sol, 140 bpm",
+        "tempo": 140,
+        "dureeMin": 3,
+        "consignes": [
+          "Intro-thème-chorus enchaînés"
+        ],
+        "notionsRevisees": [
+          "L14",
+          "L23"
+        ],
+        "defiPlaisir": "Chorus arpèges seuls"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L38",
+      "module": 6,
+      "order": 44,
+      "title": "Coquette",
+      "objective": "Apprendre Coquette : thème, grille, pompe et premier chorus.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L37"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Coquette : Melody",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=nWTkwjkTLpk",
+          "language": "fr",
+          "startSec": null,
+          "why": "mélodie + notes de grille (F°/D° fin de E, Em7 ou A7 mesure 3). Sec : playlist Martin « Comment apprendre un thème de jazz » (URL individuelle non vérifiée) Référence du rapport : thème Coquette de L17."
+        },
+        {
+          "role": "backing",
+          "title": "Coquette : Melody",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=nWTkwjkTLpk",
+          "language": "fr",
+          "startSec": null,
+          "why": "mélodie + notes de grille (F°/D° fin de E, Em7 ou A7 mesure 3). Sec : playlist Martin « Comment apprendre un thème de jazz » (URL individuelle non vérifiée) Référence du rapport : vidéo de L17 réutilisée pour cette leçon."
+        },
+        {
+          "role": "backing",
+          "title": "Coquette: A section (190 bpm)",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=iXGOPf0kD88",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "backing",
+          "title": "Coquette: A section (190 bpm)",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=LYRJam6LcuA",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "A en boucle, II-V-I en Ré, 120→190 bpm",
+        "tempoStart": 120,
+        "tempoTarget": 190,
+        "minutes": 10
+      },
+      "validation": "A sans se perdre",
+      "commonErrors": [
+        "mauvais accord de fin de E (voir L17)"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "anatole Ré, zones arpèges",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "boucler le A seul en séance de 10 min"
+      ],
+      "mnemonic": "Coquette tourne en Ré",
+      "miniTest": "4 A de suite, chorus différent à chaque fois",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Coquette », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "A en boucle, 160 bpm",
+        "tempo": 160,
+        "dureeMin": 3,
+        "consignes": [
+          "4 A, 4 idées différentes"
+        ],
+        "notionsRevisees": [
+          "L17",
+          "L33"
+        ],
+        "defiPlaisir": "Placer un enclosure par A"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L39",
+      "module": 6,
+      "order": 45,
+      "title": "Djangology",
+      "objective": "Apprendre Djangology : thème, grille, pompe et premier chorus.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L38"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Djangology (Django Reinhardt) - Solo et tablature",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=pueLxib9zG4",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "secours",
+          "title": "Gypsy Jazz Guitar Lesson: Djangology",
+          "channel": "Jimmy Grant",
+          "url": "https://www.youtube.com/watch?v=EN6nXwmwJmI",
+          "language": "en",
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "backing",
+          "title": "Gypsy Jazz Guitar Lesson: Djangology",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=004AJ4R9jNc",
+          "language": "en",
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "backing",
+          "title": "Djangology — thème lent avec tablature",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=0jskLLKcfUQ",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "thème AABA 28 mesures, 90→160 bpm",
+        "tempoStart": 90,
+        "tempoTarget": 160,
+        "minutes": 10
+      },
+      "validation": "pont de 4 mesures repéré",
+      "commonErrors": [
+        "compter 32 mesures"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "AABA 8-8-4-8",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "compter le pont à voix haute"
+      ],
+      "mnemonic": "pont court, attention",
+      "miniTest": "annoncer chaque section en jouant la pompe",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Djangology », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "AABA, 130 bpm",
+        "tempo": 130,
+        "dureeMin": 3,
+        "consignes": [
+          "Pompe + annoncer les sections"
+        ],
+        "notionsRevisees": [
+          "L14"
+        ],
+        "defiPlaisir": "Pont de 4 mesures sans hésiter"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L40",
+      "module": 6,
+      "order": 46,
+      "title": "Blues en mineur",
+      "objective": "Apprendre Blues en mineur : thème, grille, pompe et premier chorus.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L39"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Minor Blues Django Reinhardt Licks",
+          "channel": "Franki Flb",
+          "url": "https://www.youtube.com/watch?v=_bdL1KWDvRE",
+          "language": "fr",
+          "startSec": null,
+          "why": "plan à 160 bpm 01:45, versions 02:04→15:50, réutilisation autres tonalités. Sec : « The Django Blues Scale », Robin Nolan, EN, https://www.youtube.com/watch?v=oXm-DJGIwKA Référence du rapport : vidéo de L15 réutilisée pour cette leçon."
+        },
+        {
+          "role": "backing",
+          "title": "Gypsy Jazz Minor Blues Backing Track (Slow Tempo)",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=Unoe1k-vEX8",
+          "language": "en",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "grille 12 mesures en Sol mineur, 90→150 bpm",
+        "tempoStart": 90,
+        "tempoTarget": 150,
+        "minutes": 10
+      },
+      "validation": "2 chorus contrastés",
+      "commonErrors": [
+        "pentatonique rock"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "grille blues + arpèges m6/dim",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "1 chorus arpèges, 1 chorus plans"
+      ],
+      "mnemonic": "blues en costume manouche",
+      "miniTest": "chorus sans bend rock",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Blues en mineur », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "12 mesures Sol mineur, 120 bpm",
+        "tempo": 120,
+        "dureeMin": 3,
+        "consignes": [
+          "Chorus arpèges / chorus plans"
+        ],
+        "notionsRevisees": [
+          "L15",
+          "L20"
+        ],
+        "defiPlaisir": "Chorus « Django » sans bend rock"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L41",
+      "module": 6,
+      "order": 47,
+      "title": "Swing 42",
+      "objective": "Apprendre Swing 42 : thème, grille, pompe et premier chorus.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L40"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Swing 42 — interprétation Joscho Stephan",
+          "channel": "Joscho Stephan",
+          "url": "https://www.youtube.com/watch?v=6dVH_FE3NSE",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "secours",
+          "title": "Swing 42 — audio Django Reinhardt",
+          "channel": "Django Reinhardt",
+          "url": "https://www.youtube.com/watch?v=hYqTyOmHrh4",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "secours",
+          "title": "Hot Tips for playing Gypsy Jazz Guitar",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=qG7hvNbaScY",
+          "language": "en",
+          "startSec": null,
+          "why": "vibrato/bends, pompe, licks Minor Swing, Swing 42 à l'octave, II-V-I mineur. Sec : playlist Martin n°13 « Comment faire les bends en Jazz Manouche ? » (URL individuelle non vérifiée) Référence du rapport : vidéo de L31 appliquée à Swing 42."
+        },
+        {
+          "role": "secours",
+          "title": "Django Enclosures Made Simple",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=6Jiw0pbrzCg",
+          "language": "en",
+          "startSec": null,
+          "why": "pattern de base, majeur/mineur/dominant, Swing 42 et Minor Swing. Sec : « How To Break Out Of The Blues Into Gypsy Jazz Using Chromatics », Robin Nolan, EN, https://www.youtube.com/watch?app=desktop&v=wgU6JpAaQio — remplir la pentatonique e Référence du rapport : vidéo de L28 appliquée à Swing 42."
+        }
+      ],
+      "exercise": {
+        "description": "thème relevé à l'oreille par phrases de 2 mesures sur anatole en Do, pompe 130→190 bpm",
+        "tempoStart": 130,
+        "tempoTarget": 190,
+        "minutes": 10
+      },
+      "validation": "thème + pont",
+      "commonErrors": [
+        "pont en Mi oublié"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "anatole Do, pont dominantes",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "relevé à l'oreille = entraînement, pas punition",
+        "ralentir la vidéo YouTube à 0,75"
+      ],
+      "mnemonic": "Swing 42 = anatole qui accélère",
+      "miniTest": "thème de mémoire au tempo -30",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Swing 42 », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Anatole Do, 150 bpm",
+        "tempo": 150,
+        "dureeMin": 3,
+        "consignes": [
+          "Thème relevé + improvisation anatole"
+        ],
+        "notionsRevisees": [
+          "L14",
+          "L28"
+        ],
+        "defiPlaisir": "Thème de mémoire au tempo -30"
+      },
+      "notes": "Pas de leçon thème/backing claire trouvée : c'est un vrai trou vidéo, comblé par : Robin enclosures appliquées à Swing 42 (L28), Robin Hot Tips thème à l'octave (L31), interprétation Joscho Stephan https://www.youtube.com/watch?v=6dVH_FE3NSE, audio Django https://www.youtube.com/watch?v=hYqTyOmHrh4. Ex : thème relevé à l'oreille par phrases de 2 mesures sur anatole en Do, pompe 130→190 bpm. Val : thème + pont. Err : pont en Mi oublié. Sch : anatole Do, pont dominantes. Ast : relevé à l'oreille = entraînement, pas punition ; ralentir la vidéo YouTube à 0,75. Mné : « Swing 42 = anatole qui accélère ». Test : thème de mémoire au tempo -30 Lacune connue : pas de leçon thème/backing claire de Swing 42 trouvée ; relevé à l'oreille guidé proposé."
+    },
+    {
+      "id": "L42",
+      "module": 6,
+      "order": 48,
+      "title": "Joseph Joseph",
+      "objective": "Apprendre Joseph Joseph : thème, grille, pompe et premier chorus.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L41"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Joseph Joseph Chord & Theme",
+          "channel": "DjangoKOR",
+          "url": "https://www.youtube.com/watch?v=VrlihwciMxI",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "backing",
+          "title": "Joseph Joseph Chord & Theme",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=zYn2rRamkS0",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "backing",
+          "title": "Joseph Joseph Chord & Theme",
+          "channel": "Martin Gioani",
+          "url": "https://www.youtube.com/watch?v=AMAImDN43sM",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "secours",
+          "title": "Joseph Joseph — interprétation Joscho/Olli",
+          "channel": "Joscho Stephan / Olli",
+          "url": "https://www.youtube.com/watch?v=iIQHQ3VwUBQ",
+          "language": null,
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "pompe à 140→200 bpm d'abord, thème lent",
+        "tempoStart": 140,
+        "tempoTarget": 200,
+        "minutes": 10
+      },
+      "validation": "pompe tenue à 200",
+      "commonErrors": [
+        "viser 240 tout de suite"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "grille mineure rapide, formes compactes",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "métronome par paliers de 5 bpm, jamais plus"
+      ],
+      "mnemonic": "vite = lent qui a réussi",
+      "miniTest": "2 chorus pompe à 200 sans tension",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Joseph Joseph », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Pompe rapide, 180-200 bpm",
+        "tempo": 180,
+        "dureeMin": 3,
+        "consignes": [
+          "Tenir la pompe en souriant, détente"
+        ],
+        "notionsRevisees": [
+          "L5",
+          "L8"
+        ],
+        "defiPlaisir": "2 chorus à 200 sans tension"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L43",
+      "module": 6,
+      "order": 49,
+      "title": "Les Yeux Noirs",
+      "objective": "Apprendre Les Yeux Noirs : thème, grille, pompe et premier chorus.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L42"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Les Yeux Noirs version Django Reinhardt - Solo et tablature",
+          "channel": "Clément Reboul",
+          "url": "https://www.youtube.com/watch?v=0ly6a3lr5QQ",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "backing",
+          "title": "Les Yeux Noirs version Django Reinhardt - Solo et tablature",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=fR14SVqXNEc",
+          "language": "fr",
+          "startSec": null,
+          "why": ""
+        }
+      ],
+      "exercise": {
+        "description": "thème/grille Dm, pompe 130→190 bpm, phrases harmoniques",
+        "tempoStart": 130,
+        "tempoTarget": 190,
+        "minutes": 10
+      },
+      "validation": "morceau complet à 170",
+      "commonErrors": [
+        "vitesse avant précision"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "Dm, A7, formes harmoniques E/A",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "découper le solo Django en 4 phrases-outils"
+      ],
+      "mnemonic": "yeux noirs, manche clair",
+      "miniTest": "thème+pompe+8 mesures de solo",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Les Yeux Noirs », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Dm rapide, 170 bpm",
+        "tempo": 170,
+        "dureeMin": 3,
+        "consignes": [
+          "Thème + phrases harmoniques"
+        ],
+        "notionsRevisees": [
+          "L26",
+          "L27"
+        ],
+        "defiPlaisir": "8 mesures de solo Django replacées"
+      },
+      "notes": ""
+    },
+    {
+      "id": "R6",
+      "module": 6,
+      "order": 50,
+      "title": "Révision du module 6 — Répertoire : 10 standards progressifs",
+      "objective": "Tout revoir du chapitre en circuit, vérifier les validations et jouer en réutilisant toutes les notions du module.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38",
+        "L39",
+        "L40",
+        "L41",
+        "L42",
+        "L43"
+      ],
+      "videos": [
+        {
+          "role": "secours",
+          "title": "Tuto Django Minor Swing Theme",
+          "channel": "Martin Gioani via Eric Legaud",
+          "url": "https://www.youtube.com/watch?v=pcFdnEcGIKc",
+          "language": "fr",
+          "startSec": null,
+          "why": " À reparcourir pour la révision du module 6 (L34)."
+        },
+        {
+          "role": "secours",
+          "title": "'Douce Ambiance' Intro Chords",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=8eZaLmHTYcY",
+          "language": "en",
+          "startSec": null,
+          "why": "intro D7-Ebmaj7-E7-F6-Bbmaj7-Ebmaj7-Am11-Ab7b5, note commune D. Sec : « Douce Ambiance // feat. RICHARD SMITH », Joscho Stephan, interprétation, thème 00:10, https://www.youtube.com/watch?v=NDPUHWzlElw ; solo tab Gonzalo Bergara https://www À reparcourir pour la révision du module 6 (L35)."
+        },
+        {
+          "role": "secours",
+          "title": "Nuages (django) Guitar tutorial with tablatures",
+          "channel": "Daniel Beja/Guitar Session",
+          "url": "https://www.youtube.com/watch?v=jtddxT8insI",
+          "language": "fr",
+          "startSec": null,
+          "why": " À reparcourir pour la révision du module 6 (L36)."
+        }
+      ],
+      "exercise": {
+        "description": "Circuit de révision : L34 Minor Swing — morceau complet sans arrêt ; L35 Douce Ambiance — intro+grille tenues ; L36 Nuages — thème chantable en jouant ; L37 I'll See You in My Dreams — chorus complet ; L38 Coquette — A sans se perdre ; L39 Djangology — pont de 4 mesures repéré ; L40 Blues en mineur — 2 chorus contrastés ; L41 Swing 42 — thème + pont ; L42 Joseph Joseph — pompe tenue à 200 ; L43 Les Yeux Noirs — morceau complet à 170",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 30
+      },
+      "validation": "Checklist du module validée : Minor Swing ; Douce Ambiance ; Nuages ; I'll See You in My Dreams ; Coquette ; Djangology ; Blues en mineur ; Swing 42 ; Joseph Joseph ; Les Yeux Noirs. Passer au module suivant seulement si chaque validation est tenue proprement ; sinon retravailler la leçon correspondante.",
+      "commonErrors": [
+        "Passer au module suivant avec une validation non tenue",
+        "Réviser en relisant seulement, sans jouer ni s'enregistrer"
+      ],
+      "visualSchema": {
+        "type": "positionMap",
+        "title": "pour chaque titre : carte de grille, forme d'accord dominante, zone du manche du thème. Ordre : du plus simple (Minor Swing) au plus rapide (Joseph Joseph, Les Yeux Noirs)",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "Revoir les schémas du module avant de jouer",
+        "S'enregistrer sur le circuit complet et noter un seul défaut à corriger",
+        "Finir par le moment jeu de synthèse, sans note"
+      ],
+      "mnemonic": "Revoir, rejouer, repartir",
+      "miniTest": "Auto-test global du module : tempos, formes, harmonie et oreille, sans regarder les solutions avant l'essai.",
+      "earFirst": "Écouter et chanter les phrases clés du module, les rejouer à l'oreille, puis vérifier sur les schémas.",
+      "funMoment": {
+        "grille": "Grille ou boucle de synthèse du module",
+        "tempo": null,
+        "dureeMin": 5,
+        "consignes": [
+          "Improviser en réutilisant toutes les notions du chapitre et des précédents",
+          "Alterner pompe et solo si le module s'y prête"
+        ],
+        "notionsRevisees": [
+          "L34",
+          "L35",
+          "L36",
+          "L37",
+          "L38",
+          "L39",
+          "L40",
+          "L41",
+          "L42",
+          "L43"
+        ],
+        "defiPlaisir": "Enregistrer sa version de synthèse du chapitre"
+      },
+      "notes": "Leçon de révision construite à partir du contenu du module ; vidéos réutilisées depuis les leçons du module, aucune URL nouvelle."
+    },
+    {
+      "id": "L44",
+      "module": 7,
+      "order": 51,
+      "title": "Construire un chorus, démarrer sans geler",
+      "objective": "Construire un chorus et démarrer un solo sans geler.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L43"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "3 Ways To Start A Gypsy Jazz Solo Without Freezing",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=W2fg8m5T7bs",
+          "language": "en",
+          "startSec": null,
+          "why": "ouvertures All of Me, Coquette (Biréli), Minor Swing. Sec : « Master The Art Of Jazz Soloing: Flow And Timing », Christiaan van Hemert, EN, https://www.youtube.com/watch?v=G0JUjELvVx0 — exercices 19:45/23:45/27:06"
+        },
+        {
+          "role": "secours",
+          "title": "Master The Art Of Jazz Soloing: Flow And Timing",
+          "channel": "Christiaan van Hemert",
+          "url": "https://www.youtube.com/watch?v=G0JUjELvVx0",
+          "language": "en",
+          "startSec": null,
+          "why": "exercices 19:45/23:45/27:06"
+        }
+      ],
+      "exercise": {
+        "description": "préparer 3 entrées par titre, 120 bpm",
+        "tempoStart": 120,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "entrée décidée avant de jouer",
+      "commonErrors": [
+        "démarrer au hasard"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "chorus en 4 cases",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "arrêter la pompe 1 mesure avant son solo pour décider"
+      ],
+      "mnemonic": "décider, puis jouer",
+      "miniTest": "3 entrées différentes sur le même backing",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Construire un chorus, démarrer sans geler », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Backing au choix, 140 bpm",
+        "tempo": 140,
+        "dureeMin": 3,
+        "consignes": [
+          "3 entrées différentes, même titre"
+        ],
+        "notionsRevisees": [
+          "L29",
+          "L33"
+        ],
+        "defiPlaisir": "Entrée décidée avant le 1"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L45",
+      "module": 7,
+      "order": 52,
+      "title": "Écoute, transcription guidée, breaks",
+      "objective": "Relever des phrases à l'oreille et travailler les breaks.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L44"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Minor Swing - Django Reinhardt Solo GYPSY JAZZ",
+          "channel": "Yaakov Hoter",
+          "url": "https://www.youtube.com/watch?v=gGQWGOCa0UA",
+          "language": "en",
+          "startSec": null,
+          "why": "glissando, tremolo, octaves, chromatique, triades, m6, dim7, encadrements, 1er chorus gratuit. Sec : « Minor Swing Django Reinhardt - Solo et tablature », Clément Reboul, FR, https://www.youtube.com/watch?v=PTOfRzt_rrk Référence du rapport : vidéo de L29 réutilisée pour cette leçon."
+        }
+      ],
+      "exercise": {
+        "description": "relever 2 mesures/semaine à l'oreille, vérifier avec tab",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "phrase relevée juste à 80 %",
+      "commonErrors": [
+        "tab d'abord, oreille jamais"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "phrase = question/réponse",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "ralentisseur YouTube 0,5-0,75",
+        "chanter en boucle sans guitare"
+      ],
+      "mnemonic": "l'oreille d'abord, les doigts ensuite",
+      "miniTest": "relever une phrase inconnue de 2 mesures",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Écoute, transcription guidée, breaks », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Phrase relevée sur boucle",
+        "tempo": null,
+        "dureeMin": 3,
+        "consignes": [
+          "Question-réponse avec l'enregistrement"
+        ],
+        "notionsRevisees": [
+          "L28",
+          "L29",
+          "L30",
+          "L31",
+          "L32",
+          "L33"
+        ],
+        "defiPlaisir": "Relever 2 mesures inconnues"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L46",
+      "module": 7,
+      "order": 53,
+      "title": "Jouer en jam : codes et tenue de grille",
+      "objective": "Tenir sa place en jam : codes, écoute et tenue de grille.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L45"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "playing JAZZ at home vs. playing at a JAM",
+          "channel": "Christiaan van Hemert",
+          "url": "https://www.youtube.com/watch?v=BYvQDGfpR4Y",
+          "language": "en",
+          "startSec": null,
+          "why": ""
+        },
+        {
+          "role": "secours",
+          "title": "Minor Swing : Jam with me !",
+          "channel": "Eva Slongo",
+          "url": "https://www.youtube.com/watch?v=o0MXYJed6P4",
+          "language": "en",
+          "startSec": null,
+          "why": "4 mesures chacun en alternance"
+        }
+      ],
+      "exercise": {
+        "description": "trading 4 mesures sur playback, pompe quand l'autre solote",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "ne jamais perdre le 1",
+      "commonErrors": [
+        "soloter par-dessus les autres, pompe trop forte"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "tour de parole en cercle",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "en jam, accompagner d'abord, soloter ensuite",
+        "connaître 5 titres par cœur vaut mieux que 20 lus"
+      ],
+      "mnemonic": "écouter est un instrument",
+      "miniTest": "trading 4/4 pendant 3 minutes sans trou",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Jouer en jam : codes et tenue de grille », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Trading 4 mesures, Minor Swing",
+        "tempo": null,
+        "dureeMin": 3,
+        "consignes": [
+          "Pompe quand « l'autre » solote, et inverse"
+        ],
+        "notionsRevisees": [],
+        "defiPlaisir": "3 min de trading sans trou"
+      },
+      "notes": ""
+    },
+    {
+      "id": "R7",
+      "module": 7,
+      "order": 54,
+      "title": "Révision du module 7 — Improvisation et jam",
+      "objective": "Tout revoir du chapitre en circuit, vérifier les validations et jouer en réutilisant toutes les notions du module.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L44",
+        "L45",
+        "L46"
+      ],
+      "videos": [
+        {
+          "role": "secours",
+          "title": "3 Ways To Start A Gypsy Jazz Solo Without Freezing",
+          "channel": "Robin Nolan",
+          "url": "https://www.youtube.com/watch?v=W2fg8m5T7bs",
+          "language": "en",
+          "startSec": null,
+          "why": "ouvertures All of Me, Coquette (Biréli), Minor Swing. Sec : « Master The Art Of Jazz Soloing: Flow And Timing », Christiaan van Hemert, EN, https://www.youtube.com/watch?v=G0JUjELvVx0 — exercices 19:45/23:45/27:06 À reparcourir pour la révision du module 7 (L44)."
+        },
+        {
+          "role": "secours",
+          "title": "Minor Swing - Django Reinhardt Solo GYPSY JAZZ",
+          "channel": "Yaakov Hoter",
+          "url": "https://www.youtube.com/watch?v=gGQWGOCa0UA",
+          "language": "en",
+          "startSec": null,
+          "why": "glissando, tremolo, octaves, chromatique, triades, m6, dim7, encadrements, 1er chorus gratuit. Sec : « Minor Swing Django Reinhardt - Solo et tablature », Clément Reboul, FR, https://www.youtube.com/watch?v=PTOfRzt_rrk Référence du rapport : vidéo de L29 réutilisée pour cette leçon. À reparcourir pour la révision du module 7 (L45)."
+        },
+        {
+          "role": "secours",
+          "title": "playing JAZZ at home vs. playing at a JAM",
+          "channel": "Christiaan van Hemert",
+          "url": "https://www.youtube.com/watch?v=BYvQDGfpR4Y",
+          "language": "en",
+          "startSec": null,
+          "why": " À reparcourir pour la révision du module 7 (L46)."
+        }
+      ],
+      "exercise": {
+        "description": "Circuit de révision : L44 Construire un chorus, démarrer sans geler — entrée décidée avant de jouer ; L45 Écoute, transcription guidée, breaks — phrase relevée juste à 80 % ; L46 Jouer en jam : codes et tenue de grille — ne jamais perdre le 1",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 30
+      },
+      "validation": "Checklist du module validée : Construire un chorus, démarrer sans geler ; Écoute, transcription guidée, breaks ; Jouer en jam : codes et tenue de grille. Passer au module suivant seulement si chaque validation est tenue proprement ; sinon retravailler la leçon correspondante.",
+      "commonErrors": [
+        "Passer au module suivant avec une validation non tenue",
+        "Réviser en relisant seulement, sans jouer ni s'enregistrer"
+      ],
+      "visualSchema": {
+        "type": "positionMap",
+        "title": "plan de chorus (entrée, développement, climax, sortie), carte des repères (début de A, pont, dernière phrase), signaux de jam",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "Revoir les schémas du module avant de jouer",
+        "S'enregistrer sur le circuit complet et noter un seul défaut à corriger",
+        "Finir par le moment jeu de synthèse, sans note"
+      ],
+      "mnemonic": "Revoir, rejouer, repartir",
+      "miniTest": "Auto-test global du module : tempos, formes, harmonie et oreille, sans regarder les solutions avant l'essai.",
+      "earFirst": "Écouter et chanter les phrases clés du module, les rejouer à l'oreille, puis vérifier sur les schémas.",
+      "funMoment": {
+        "grille": "Grille ou boucle de synthèse du module",
+        "tempo": null,
+        "dureeMin": 5,
+        "consignes": [
+          "Improviser en réutilisant toutes les notions du chapitre et des précédents",
+          "Alterner pompe et solo si le module s'y prête"
+        ],
+        "notionsRevisees": [
+          "L44",
+          "L45",
+          "L46"
+        ],
+        "defiPlaisir": "Enregistrer sa version de synthèse du chapitre"
+      },
+      "notes": "Leçon de révision construite à partir du contenu du module ; vidéos réutilisées depuis les leçons du module, aucune URL nouvelle."
+    },
+    {
+      "id": "L47",
+      "module": 8,
+      "order": 55,
+      "title": "Technique et vitesse sans tension",
+      "objective": "",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L46"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "GYPSY JAZZ TECHNIQUE BUILDERS",
+          "channel": "Christiaan van Hemert",
+          "url": "https://www.youtube.com/watch?v=wPLoc4r9IcI",
+          "language": "en",
+          "startSec": 530,
+          "why": "exercices 8:50/17:45/22:50/30:10/35:48/43:20/49:30. Sec : « Gypsy Swing Guitar with Joscho Stephan », EN, https://www.youtube.com/watch?v=yfiHsJR64JA — vitesse 13:55, pratique 18:45, rest strokes 21:40, arpèges 24:45, rythme 37:40, accords "
+        },
+        {
+          "role": "secours",
+          "title": "Gypsy Swing Guitar with Joscho Stephan",
+          "channel": "Joscho Stephan",
+          "url": "https://www.youtube.com/watch?v=yfiHsJR64JA",
+          "language": "en",
+          "startSec": null,
+          "why": "vitesse 13:55, pratique 18:45, rest strokes 21:40, arpèges 24:45, rythme 37:40, accords 40:15"
+        }
+      ],
+      "exercise": {
+        "description": "1 exercice, +5 bpm quand propre 3 fois, 10 min",
+        "tempoStart": 5,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "tempo cible sans crispation",
+      "commonErrors": [
+        "monter le tempo avec des fautes"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "échelle de tempo affichée",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "alterner jour lent/jour rapide",
+        "arrêter à la première douleur"
+      ],
+      "mnemonic": "propre, puis vite",
+      "miniTest": "même exercice à -20 bpm, son identique",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Technique et vitesse sans tension », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Exercice du moment, échelle de tempo",
+        "tempo": null,
+        "dureeMin": 3,
+        "consignes": [
+          "+5 bpm quand propre, jeu de paliers"
+        ],
+        "notionsRevisees": [
+          "L3",
+          "L21"
+        ],
+        "defiPlaisir": "Battre son record propre, pas son record sale"
+      },
+      "notes": ""
+    },
+    {
+      "id": "L48",
+      "module": 8,
+      "order": 56,
+      "title": "Runs longs et performance",
+      "objective": "",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L47"
+      ],
+      "videos": [
+        {
+          "role": "principale",
+          "title": "Django Reinhardt Speed Book (1/8 Django's Favorite Position)",
+          "channel": "Nuno Marinho",
+          "url": "https://www.youtube.com/watch?v=5-0YGxSCAvg",
+          "language": "en",
+          "startSec": null,
+          "why": "position A, licks chapitrées (Coquette 00:45, Nuages 10:17…). Sec : « Gypsy Jazz Workout - Django's Tiger Solo Run », EN, https://www.youtube.com/watch?v=SQSA6gOsIYk — run de fin 8 mesures, 3 tempos, 3 tonalités"
+        },
+        {
+          "role": "secours",
+          "title": "Gypsy Jazz Workout - Django's Tiger Solo Run",
+          "channel": "",
+          "url": "https://www.youtube.com/watch?v=SQSA6gOsIYk",
+          "language": "en",
+          "startSec": null,
+          "why": "run de fin 8 mesures, 3 tempos, 3 tonalités"
+        }
+      ],
+      "exercise": {
+        "description": "run en 3 tonalités, tempo progressif",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 10
+      },
+      "validation": "run replacé en chorus",
+      "commonErrors": [
+        "run appris dans 1 seule tonalité"
+      ],
+      "visualSchema": {
+        "type": "fretboard",
+        "title": "position A/G/E de Django (2 notes/corde)",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "transposer par le schéma, vérifier par l'oreille"
+      ],
+      "mnemonic": "une forme, toutes les tonalités",
+      "miniTest": "run en tonalité tirée au hasard",
+      "earFirst": "Écouter d'abord l'exemple de la leçon « Runs longs et performance », chanter la phrase ou le rythme, essayer de le rejouer à l'oreille, puis seulement regarder le schéma et la vidéo.",
+      "funMoment": {
+        "grille": "Run sur backing, tonalité tirée au sort",
+        "tempo": null,
+        "dureeMin": 3,
+        "consignes": [
+          "Run replacé dans un chorus improvisé"
+        ],
+        "notionsRevisees": [
+          "L21",
+          "L44"
+        ],
+        "defiPlaisir": "Run en tonalité surprise"
+      },
+      "notes": ""
+    },
+    {
+      "id": "R8",
+      "module": 8,
+      "order": 57,
+      "title": "Révision du module 8 — Vitesse et performance",
+      "objective": "Tout revoir du chapitre en circuit, vérifier les validations et jouer en réutilisant toutes les notions du module.",
+      "level": "intermédiaire",
+      "prerequisites": [
+        "L47",
+        "L48"
+      ],
+      "videos": [
+        {
+          "role": "secours",
+          "title": "GYPSY JAZZ TECHNIQUE BUILDERS",
+          "channel": "Christiaan van Hemert",
+          "url": "https://www.youtube.com/watch?v=wPLoc4r9IcI",
+          "language": "en",
+          "startSec": 530,
+          "why": "exercices 8:50/17:45/22:50/30:10/35:48/43:20/49:30. Sec : « Gypsy Swing Guitar with Joscho Stephan », EN, https://www.youtube.com/watch?v=yfiHsJR64JA — vitesse 13:55, pratique 18:45, rest strokes 21:40, arpèges 24:45, rythme 37:40, accords  À reparcourir pour la révision du module 8 (L47)."
+        },
+        {
+          "role": "secours",
+          "title": "Django Reinhardt Speed Book (1/8 Django's Favorite Position)",
+          "channel": "Nuno Marinho",
+          "url": "https://www.youtube.com/watch?v=5-0YGxSCAvg",
+          "language": "en",
+          "startSec": null,
+          "why": "position A, licks chapitrées (Coquette 00:45, Nuages 10:17…). Sec : « Gypsy Jazz Workout - Django's Tiger Solo Run », EN, https://www.youtube.com/watch?v=SQSA6gOsIYk — run de fin 8 mesures, 3 tempos, 3 tonalités À reparcourir pour la révision du module 8 (L48)."
+        }
+      ],
+      "exercise": {
+        "description": "Circuit de révision : L47 Technique et vitesse sans tension — tempo cible sans crispation ; L48 Runs longs et performance — run replacé en chorus",
+        "tempoStart": null,
+        "tempoTarget": null,
+        "minutes": 30
+      },
+      "validation": "Checklist du module validée : Technique et vitesse sans tension ; Runs longs et performance. Passer au module suivant seulement si chaque validation est tenue proprement ; sinon retravailler la leçon correspondante.",
+      "commonErrors": [
+        "Passer au module suivant avec une validation non tenue",
+        "Réviser en relisant seulement, sans jouer ni s'enregistrer"
+      ],
+      "visualSchema": {
+        "type": "positionMap",
+        "title": "échelle de tempo, formes diagonales rapides, journal de tempos par leçon",
+        "rootNote": null,
+        "showDegrees": true
+      },
+      "tips": [
+        "Revoir les schémas du module avant de jouer",
+        "S'enregistrer sur le circuit complet et noter un seul défaut à corriger",
+        "Finir par le moment jeu de synthèse, sans note"
+      ],
+      "mnemonic": "Revoir, rejouer, repartir",
+      "miniTest": "Auto-test global du module : tempos, formes, harmonie et oreille, sans regarder les solutions avant l'essai.",
+      "earFirst": "Écouter et chanter les phrases clés du module, les rejouer à l'oreille, puis vérifier sur les schémas.",
+      "funMoment": {
+        "grille": "Grille ou boucle de synthèse du module",
+        "tempo": null,
+        "dureeMin": 5,
+        "consignes": [
+          "Improviser en réutilisant toutes les notions du chapitre et des précédents",
+          "Alterner pompe et solo si le module s'y prête"
+        ],
+        "notionsRevisees": [
+          "L47",
+          "L48"
+        ],
+        "defiPlaisir": "Enregistrer sa version de synthèse du chapitre"
+      },
+      "notes": "Leçon de révision construite à partir du contenu du module ; vidéos réutilisées depuis les leçons du module, aucune URL nouvelle."
+    }
+  ]
+}
